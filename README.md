@@ -41,8 +41,8 @@ python pipeline/00_fetch.py
 python pipeline/00_fetch.py --verify-only
 ```
 
-The catalogue pins 313 files from 11 selected sources. A fresh acquisition requires
-about 2.94 GB for raw inputs. Interrupted downloads can resume and completed files are
+The catalogue pins 361 files from 11 selected sources. A fresh acquisition requires
+about 2.96 GB for raw inputs. Interrupted downloads can resume and completed files are
 checked against their pinned size and checksum. Git ignores `pipeline/raw/`.
 
 The suitability constraint uses mapped OpenStreetMap protected areas and national

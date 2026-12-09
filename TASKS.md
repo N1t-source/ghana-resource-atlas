@@ -7,9 +7,9 @@ promotes artefacts and marks a task done only after its artefact exists and its 
 | ID | Owner | Task | Needs | State | Artefact | Check |
 |----|-------|------|-------|-------|----------|-------|
 | 0.1 | Orchestrator | Read brief and mockup, confirm stack | — | done | `README.md` | Vite rationale and MapLibre pin recorded |
-| 1.1 | A1 | Verify licences and pin inputs and checksums | 0.1 | done | `pipeline/sources.yaml` | 313 selected pins passed catalogue checks. Pending offshore coverage is documented |
+| 1.1 | A1 | Verify licences and pin inputs and checksums | 0.1 | done | `pipeline/sources.yaml` | 361 selected pins passed catalogue checks, including the corrected SOC coverage. Pending offshore coverage is documented |
 | 1.2 | A1 | Prepare UI attribution | 1.1 | done | `app/src/data/attribution.json` | All 11 selected source IDs have a credit and licence link |
-| 2.1 | A2 | Implement and run resumable acquisition | A1 selected pins | done | `pipeline/00_fetch.py`, `pipeline/raw/` | Resume and tamper checks passed. Independent verification matched all 313 pins and 2,937,401,113 bytes |
+| 2.1 | A2 | Implement and run resumable acquisition | A1 selected pins | done | `pipeline/00_fetch.py`, `pipeline/raw/` | Resume and tamper checks passed. Independent verification matched all 361 pins and 2,955,043,413 bytes |
 | 3.1 | A3 | Mosaic, void-fill, project and clip DEM | 2.1 | done | `pipeline/derived/dem_utm.tif` | Projected DEM reopened on the 30 m UTM 30N grid. All five approved elevation samples passed within ±25 m |
 | 3.2 | A3 | Derive slope, aspect and hillshade | 3.1 | done | `pipeline/derived/`, `pipeline/A3/surfaces-verification.json` | 293,158,808 valid cells per raster. All four masks matched the buffered boundary, the 45° plane test passed, and 424,800 source cells matched along 59 tile edges |
 | 3.3 | A3 | Build terrain and shaded relief tiles | 3.2 | done | `pipeline/tiles/`, `pipeline/01_terrain.py` | Canonical verifier decoded all 3,711 tiles per archive across z0–12, checked clipped relief alpha and matched staged SHA-256 values. Terrain-RGB is 116,328,258 bytes and requires external storage |
@@ -47,6 +47,18 @@ promotes artefacts and marks a task done only after its artefact exists and its 
   [Leklata field measurements](https://www.countryhighpoints.com/highpoints-of-ghana-togo-benin/)
 
 ## Work notes
+
+- A5 found incomplete SOC tile coverage in the source catalogue. Publisher VRTs use
+  different tile tessellations for pH and SOC. A5 may stage corrected SoilGrids pins
+  and acquisition evidence in its own directory. The orchestrator will validate and
+  promote the catalogue correction, then run the canonical acquisition verifier.
+  Keep the approved model and NoData rules. Production scoring resumes after the
+  corrected source coverage and checksums pass.
+- The 48 missing SOC files are now in `pipeline/raw/isric-soilgrids/` and their
+  pins are in `pipeline/sources.yaml`. The orchestrator independently matched
+  their SHA-256 values and 17,642,300 total bytes. Full acquisition verification
+  passed against all 361 selected files. A5 should rebuild the soil stage
+  with the corrected catalogue and preserve the approval already recorded.
 
 - The four completed terrain rasters are available at their canonical paths in
   `pipeline/derived/`. The production DEM measured 903.9 m at Leklata, 60.5 m at
