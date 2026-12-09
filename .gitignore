@@ -1,0 +1,9 @@
+pipeline/raw/
+pipeline/derived/
+pipeline/tiles/
+node_modules/
+.next/
+dist/
+.vercel/
+*.tif
+*.mbtiles

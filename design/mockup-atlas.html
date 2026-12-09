@@ -1,0 +1,268 @@
+<title>Ghana Resource Atlas</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="A mockup of a web map of Ghana showing shaded terrain clipped to the national border, Lake Volta, and markers for known mineral and hydrocarbon deposits. Layer switches turn hillshade, water, deposits and distance rings on and off; clicking a deposit shows its details and a radius ring measured in kilometres. Also described as a topographic atlas, a GIS mockup, a MapLibre or Leaflet layer prototype, or a geology and mining map of Ghana.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: map plate on the left, field-notebook control column on the right; stacks to one column on a phone. */
+:root{
+  --paper:#f2f3f0; --plate:#e8e9e4; --ink:#1d2225; --ink-soft:#5a6469;
+  --rule:#cfd2ca; --accent:#a8641f; --water:#2f6f74;
+  --low:#8d9f78; --mid:#c6b47c; --high:#a96a43;
+  --fit-build:#3f6f93; --fit-farm:#5f8a35; --fit-no:#9c4a4a;
+  --font-display:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --font-body:"IBM Plex Sans",system-ui,sans-serif;
+  --font-mono:"IBM Plex Mono",ui-monospace,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#15191b; --plate:#1d2225; --ink:#e7e9e6; --ink-soft:#9aa4a8;
+  --rule:#333b3f; --accent:#d59a52; --water:#3e939c;
+  --low:#5d7254; --mid:#8e8155; --high:#8a5436;
+  --fit-build:#6ea7cd; --fit-farm:#8fbb5c; --fit-no:#cf7676;
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --paper:#15191b; --plate:#1d2225; --ink:#e7e9e6; --ink-soft:#9aa4a8;
+  --rule:#333b3f; --accent:#d59a52; --water:#3e939c;
+  --low:#5d7254; --mid:#8e8155; --high:#8a5436;
+  --fit-build:#6ea7cd; --fit-farm:#8fbb5c; --fit-no:#cf7676;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--font-body);line-height:1.5;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 40px}
+header{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;border-bottom:1px solid var(--rule);padding-bottom:14px;margin-bottom:22px}
+h1{font-family:var(--font-display);font-size:1.6rem;font-weight:700;letter-spacing:-.01em;margin:0;text-wrap:balance}
+.sub{color:var(--ink-soft);font-size:.9rem;max-width:62ch;margin:0}
+.tag{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);border:1px solid var(--rule);border-radius:2px;padding:3px 7px}
+.grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:820px){.grid{grid-template-columns:1fr}}
+.plate{background:var(--plate);border:1px solid var(--rule);min-width:0;position:relative}
+svg{display:block;width:100%;height:auto;max-width:100%}
+.plate figcaption{font-family:var(--font-mono);font-size:.68rem;color:var(--ink-soft);border-top:1px solid var(--rule);padding:8px 12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.panel{min-width:0;display:flex;flex-direction:column;gap:22px}
+h2{font-family:var(--font-display);font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 10px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+.switches{display:flex;flex-direction:column;gap:7px}
+label.sw{display:flex;gap:9px;align-items:center;font-size:.9rem;cursor:pointer}
+input[type=checkbox]{accent-color:var(--accent);width:15px;height:15px;margin:0}
+input:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.legend{display:flex;flex-direction:column;gap:6px}
+.legend div{display:flex;gap:9px;align-items:center;font-size:.85rem}
+.dot{width:11px;height:11px;border-radius:50%;flex:none;border:1px solid rgba(0,0,0,.25)}
+.sw-box{width:16px;height:13px;flex:none;border:1px solid var(--rule)}
+.hint{font-size:.78rem;color:var(--ink-soft);margin:9px 0 0}
+.count{font-family:var(--font-mono);font-size:.75rem;color:var(--ink-soft);margin-left:auto}
+.ramp{display:flex;height:9px;margin-top:4px;border:1px solid var(--rule)}
+.ramp span{flex:1}
+.ramp-labels{display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:.68rem;color:var(--ink-soft);margin-top:3px}
+.detail{border:1px solid var(--rule);background:var(--plate);padding:13px 14px}
+.detail .nm{font-family:var(--font-display);font-size:1.02rem;font-weight:600;margin:0 0 2px}
+.detail .ty{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+.detail p{font-size:.85rem;margin:0 0 10px;color:var(--ink-soft)}
+.detail dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:0;font-size:.82rem}
+.detail dt{color:var(--ink-soft);font-size:.75rem}
+.detail dd{margin:0;font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+.ring-row{display:flex;gap:10px;align-items:center;margin-top:12px;font-size:.82rem}
+input[type=range]{flex:1;accent-color:var(--accent);min-width:0}
+.ring-val{font-family:var(--font-mono);font-variant-numeric:tabular-nums;min-width:5.5ch;text-align:right}
+.sources{font-size:.82rem;color:var(--ink-soft);margin:0;padding-left:18px}
+.sources li{margin-bottom:5px}
+.sources b{color:var(--ink);font-weight:600}
+.site{cursor:pointer}
+.site circle.hit{fill:transparent}
+.site.on circle.mk{stroke-width:2.4}
+.tip{font-family:var(--font-mono);font-size:9.5px;fill:var(--ink);pointer-events:none}
+@media (prefers-reduced-motion:no-preference){.site circle.mk{transition:r .12s ease}}
+</style>
+
+<div class="wrap">
+<header>
+  <h1>Ghana Resource Atlas</h1>
+  <span class="tag">Mockup &middot; illustrative data</span>
+  <p class="sub">What a self-hosted terrain-and-deposits map could look like: elevation clipped to the national border, water, and known occurrences you can click. Geometry here is simplified by hand and the deposit list is a sample, so treat positions as indicative, not surveyed.</p>
+</header>
+
+<div class="grid">
+  <figure class="plate" style="margin:0">
+    <svg id="map" viewBox="0 0 520 722" role="img" aria-label="Simplified map of Ghana with shaded relief, Lake Volta and markers for known mineral and hydrocarbon deposits"></svg>
+    <figcaption><span>Albers-like linear projection &middot; simplified outline</span><span id="scalelab">0 &mdash; 100 km</span></figcaption>
+  </figure>
+
+  <div class="panel">
+    <section>
+      <h2>Layers</h2>
+      <div class="switches">
+        <label class="sw"><input type="checkbox" id="l-relief" checked> Shaded relief</label>
+        <label class="sw"><input type="checkbox" id="l-water" checked> Lake Volta &amp; coast</label>
+        <label class="sw"><input type="checkbox" id="l-sites" checked> Known deposits</label>
+        <label class="sw"><input type="checkbox" id="l-labels"> Deposit labels</label>
+        <label class="sw"><input type="checkbox" id="l-ring" checked> Distance ring on selection</label>
+      </div>
+    </section>
+
+    <section>
+      <h2>Land suitability</h2>
+      <div class="switches">
+        <label class="sw"><input type="checkbox" id="l-build" checked> <svg class="sw-box" viewBox="0 0 16 13"><rect width="16" height="13" fill="url(#p-build)"/></svg> Buildable &mdash; slope under 8&deg;</label>
+        <label class="sw"><input type="checkbox" id="l-farm" checked> <svg class="sw-box" viewBox="0 0 16 13"><rect width="16" height="13" fill="url(#p-farm)"/></svg> Farmable &mdash; soil and rainfall</label>
+        <label class="sw"><input type="checkbox" id="l-no" checked> <svg class="sw-box" viewBox="0 0 16 13"><rect width="16" height="13" fill="url(#p-no)"/></svg> Constrained &mdash; steep, flood or protected</label>
+      </div>
+      <p class="hint">Zones here are hand-drawn to show the idea. The real version scores a grid from slope, land cover, soil and distance to water and roads, then dissolves the passing cells into polygons.</p>
+    </section>
+
+    <section>
+      <h2>Commodity</h2>
+      <div class="legend" id="legend"></div>
+      <div class="ramp"><span style="background:var(--low)"></span><span style="background:var(--mid)"></span><span style="background:var(--high)"></span></div>
+      <div class="ramp-labels"><span>0 m</span><span>~400 m</span><span>900 m +</span></div>
+    </section>
+
+    <section>
+      <h2>Selection</h2>
+      <div class="detail" id="detail"></div>
+    </section>
+
+    <section>
+      <h2>Where the real data comes from</h2>
+      <ul class="sources">
+        <li><b>Elevation</b> &mdash; NASA SRTM 30 m, or Copernicus GLO-30. Free, global, public domain or open licence.</li>
+        <li><b>Border and districts</b> &mdash; GADM, or Ghana Statistical Service boundary files.</li>
+        <li><b>Deposits</b> &mdash; USGS Mineral Resources Data System, the USGS Africa mineral database, and the Ghana Geological Survey Authority.</li>
+        <li><b>Oil and gas</b> &mdash; Petroleum Commission Ghana block maps.</li>
+        <li><b>Slope and suitability inputs</b> &mdash; slope from the same SRTM tiles, land cover from ESA WorldCover 10 m, soil from ISRIC SoilGrids, protected areas from the WDPA, flood extent from the JRC Global Surface Water layer.</li>
+        <li><b>Water and roads</b> &mdash; OpenStreetMap extracts via Geofabrik.</li>
+        <li><b>Hosting</b> &mdash; everything here is static: one HTML page plus GeoJSON and tiles, which Vercel serves on the free tier with no server running anywhere.</li>
+        <li><b>Basemap tiles</b> &mdash; OSM-derived styles. Google tiles carry terms that make self-hosting awkward.</li>
+      </ul>
+    </section>
+  </div>
+</div>
+
+<script>
+const B={lonMin:-3.62,lonMax:1.62,latMin:4.28,latMax:11.46},W=520,H=722;
+const pxLat=H/(B.latMax-B.latMin);
+const X=lon=>(lon-B.lonMin)/(B.lonMax-B.lonMin)*W, Y=lat=>(B.latMax-lat)/(B.latMax-B.latMin)*H;
+const kmToPx=km=>km/111.32*pxLat;
+
+const outline=[[10.70,-2.93],[11.00,-2.83],[11.00,-1.60],[11.00,-1.05],[10.90,-0.62],[11.12,-0.15],[11.05,0.05],[10.40,0.25],[9.50,0.40],[9.00,0.25],[8.50,0.55],[8.20,0.62],[7.40,0.52],[6.80,0.72],[6.10,1.20],[5.75,0.72],[5.75,0.02],[5.55,-0.22],[5.10,-1.02],[4.90,-1.76],[4.75,-2.10],[4.95,-2.90],[5.10,-3.25],[5.50,-3.10],[5.60,-2.75],[6.50,-2.92],[7.00,-2.70],[8.00,-2.80],[8.60,-2.60],[9.50,-2.72],[10.00,-2.76]];
+const volta=[[6.30,0.05],[6.65,-0.02],[7.00,-0.10],[7.40,-0.05],[7.75,-0.14],[8.10,-0.26],[8.50,-0.38],[8.80,-0.62],[9.08,-0.95],[9.15,-1.14]];
+const oti=[[8.12,-0.26],[8.45,0.02],[8.85,0.14],[9.20,0.18]];
+const afram=[[7.00,-0.10],[6.92,-0.60],[6.85,-0.98],[6.80,-1.18]];
+const relief=[
+ {lat:6.55,lon:-1.95,rx:62,ry:44,rot:-25,lv:2},{lat:6.75,lon:-0.95,rx:40,ry:30,rot:30,lv:2},
+ {lat:6.25,lon:-0.60,rx:26,ry:18,rot:35,lv:3},{lat:6.60,lon:-2.60,rx:34,ry:24,rot:-10,lv:2},
+ {lat:7.30,lon:0.35,rx:20,ry:52,rot:12,lv:3},{lat:8.30,lon:0.42,rx:16,ry:40,rot:5,lv:2},
+ {lat:6.00,lon:0.10,rx:22,ry:16,rot:40,lv:3},{lat:10.45,lon:-0.35,rx:54,ry:20,rot:-8,lv:2},
+ {lat:9.20,lon:-2.30,rx:44,ry:30,rot:15,lv:1},{lat:7.90,lon:-1.90,rx:50,ry:34,rot:0,lv:1},
+ {lat:5.60,lon:-1.60,rx:48,ry:26,rot:-12,lv:1},{lat:10.20,lon:-1.80,rx:40,ry:26,rot:10,lv:1}];
+
+const suit=[
+ {k:'build',p:[[5.55,-0.52],[5.78,-0.12],[6.08,0.16],[6.18,0.58],[5.88,0.78],[5.70,0.42],[5.58,0.04],[5.44,-0.40]]},
+ {k:'build',p:[[6.42,-1.92],[6.82,-1.98],[7.12,-1.68],[6.96,-1.22],[6.58,-1.18],[6.32,-1.50]]},
+ {k:'build',p:[[9.30,-1.05],[9.72,-1.00],[9.78,-0.52],[9.40,-0.42],[9.18,-0.70]]},
+ {k:'farm',p:[[7.20,-2.70],[8.00,-2.58],[8.22,-1.20],[7.90,-0.34],[7.20,-0.30],[6.90,-1.30],[6.96,-2.30]]},
+ {k:'farm',p:[[9.45,-2.55],[10.40,-2.60],[10.80,-1.22],[10.70,-0.30],[9.92,-0.26],[9.52,-1.12],[9.30,-2.00]]},
+ {k:'farm',p:[[5.90,-2.60],[6.50,-2.72],[6.62,-2.10],[6.20,-1.80],[5.82,-2.05]]},
+ {k:'no',p:[[5.95,0.42],[6.58,0.18],[7.35,0.46],[8.42,0.56],[8.20,0.64],[7.28,0.56],[6.52,0.28],[5.92,0.56]]},
+ {k:'no',p:[[6.04,-0.72],[6.38,-0.50],[6.26,-0.38],[5.98,-0.58]]},
+ {k:'no',p:[[10.20,-0.72],[10.72,-0.52],[10.66,-0.18],[10.12,-0.40]]}];
+const fit={build:{c:'var(--fit-build)',n:'Buildable'},farm:{c:'var(--fit-farm)',n:'Farmable'},no:{c:'var(--fit-no)',n:'Constrained'}};
+
+const cats={
+ gold:{c:'#c08a2e',n:'Gold'},bauxite:{c:'#b4533a',n:'Bauxite'},ferrous:{c:'#45688c',n:'Manganese &amp; iron'},
+ oil:{c:'#2f6f74',n:'Oil &amp; gas'},industrial:{c:'#7b6a58',n:'Limestone &amp; salt'},critical:{c:'#6a5a8c',n:'Lithium &amp; diamond'}};
+const sites=[
+ {n:'Obuasi',k:'gold',lat:6.20,lon:-1.67,r:'Birimian greenstone belt',note:'Deep underground mine on the Ashanti belt, worked for over a century.'},
+ {n:'Tarkwa',k:'gold',lat:5.30,lon:-1.99,r:'Tarkwaian conglomerate',note:'Shallow open pits in palaeo-placer conglomerate.'},
+ {n:'Damang',k:'gold',lat:5.52,lon:-1.82,r:'Tarkwaian / Birimian contact',note:'Sits on the same belt as Tarkwa, a short way north.'},
+ {n:'Prestea',k:'gold',lat:5.43,lon:-2.14,r:'Ashanti belt shear zone',note:'Vein-hosted gold along the Ashanti fault.'},
+ {n:'Ahafo',k:'gold',lat:7.08,lon:-2.37,r:'Sefwi belt',note:'Open-pit and underground operations in the north-west of the belt.'},
+ {n:'Akyem',k:'gold',lat:6.35,lon:-0.98,r:'Asankrangwa / Kibi belt',note:'Open pit east of the Kwahu plateau.'},
+ {n:'Bibiani',k:'gold',lat:6.46,lon:-2.32,r:'Bibiani belt',note:'Older workings reopened on a shear-hosted system.'},
+ {n:'Nsuta',k:'ferrous',lat:5.27,lon:-1.93,r:'Birimian metasediment',note:'Long-running manganese mine near Tarkwa.'},
+ {n:'Sheini',k:'ferrous',lat:9.40,lon:0.20,r:'Buem structural unit',note:'Iron formation in the east; explored but undeveloped.'},
+ {n:'Opon Mansi',k:'ferrous',lat:5.35,lon:-1.50,r:'Birimian',note:'Iron occurrence south-west of Lake Bosomtwe.'},
+ {n:'Awaso',k:'bauxite',lat:6.23,lon:-2.29,r:'Plateau laterite',note:'Bauxite cap on a flat-topped hill, the one producing deposit.'},
+ {n:'Nyinahin',k:'bauxite',lat:6.60,lon:-2.40,r:'Plateau laterite',note:'Large undeveloped bauxite plateau.'},
+ {n:'Kyebi',k:'bauxite',lat:6.17,lon:-0.56,r:'Atewa range laterite',note:'Bauxite over the Atewa forest ridge; contested on conservation grounds.'},
+ {n:'Akwatia',k:'critical',lat:6.05,lon:-0.75,r:'Birim river alluvium',note:'Alluvial diamond field along the Birim.'},
+ {n:'Ewoyaa',k:'critical',lat:5.25,lon:-1.05,r:'Pegmatite swarm',note:'Spodumene pegmatites; the lithium project nearest to development.'},
+ {n:'Buipe',k:'industrial',lat:8.75,lon:-1.52,r:'Voltaian limestone',note:'Limestone at the edge of the Volta basin, used for cement.'},
+ {n:'Nauli',k:'industrial',lat:5.05,lon:-2.55,r:'Sekondian sediments',note:'Limestone in the far south-west.'},
+ {n:'Songor lagoon',k:'industrial',lat:5.80,lon:0.30,r:'Coastal lagoon',note:'Solar salt pans behind the shore.'},
+ {n:'Ada',k:'industrial',lat:5.82,lon:0.63,r:'Volta delta',note:'Salt winning at the river mouth.'},
+ {n:'Jubilee field',k:'oil',lat:4.68,lon:-2.88,r:'Deepwater Tano basin',note:'Offshore oil, about 60 km from the coast.'},
+ {n:'TEN field',k:'oil',lat:4.52,lon:-2.98,r:'Deepwater Tano basin',note:'Tweneboa-Enyenra-Ntomme, west of Jubilee.'},
+ {n:'Voltaian basin play',k:'oil',lat:8.30,lon:-0.62,r:'Voltaian sediments',note:'Onshore frontier acreage; no discovery yet.'}];
+
+const poly=p=>p.map(([la,lo])=>X(lo).toFixed(1)+','+Y(la).toFixed(1)).join(' ');
+const line=p=>'M'+p.map(([la,lo])=>X(lo).toFixed(1)+' '+Y(la).toFixed(1)).join(' L');
+const lv=['var(--low)','var(--mid)','var(--high)'];
+
+let svg=`<defs>
+<clipPath id="cc"><polygon points="${poly(outline)}"/></clipPath>
+<filter id="sm" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="13"/></filter>
+<pattern id="p-build" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="var(--fit-build)" fill-opacity=".10"/><line x1="0" y1="0" x2="0" y2="7" stroke="var(--fit-build)" stroke-width="1.7" stroke-opacity=".55"/></pattern>
+<pattern id="p-farm" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="var(--fit-farm)" fill-opacity=".10"/><circle cx="3.5" cy="3.5" r="1.25" fill="var(--fit-farm)" fill-opacity=".65"/></pattern>
+<pattern id="p-no" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="var(--fit-no)" fill-opacity=".08"/><path d="M0 0 L8 8 M8 0 L0 8" stroke="var(--fit-no)" stroke-width="1.2" stroke-opacity=".55"/></pattern>
+<radialGradient id="sea" cx="35%" cy="100%" r="90%"><stop offset="0" stop-color="var(--water)" stop-opacity=".30"/><stop offset="1" stop-color="var(--water)" stop-opacity=".07"/></radialGradient>
+</defs>
+<rect x="0" y="0" width="${W}" height="${H}" fill="url(#sea)"/>
+<polygon points="${poly(outline)}" fill="var(--low)" fill-opacity=".55"/>
+<g id="g-relief" clip-path="url(#cc)" filter="url(#sm)">`;
+relief.forEach(r=>{svg+=`<ellipse cx="${X(r.lon).toFixed(1)}" cy="${Y(r.lat).toFixed(1)}" rx="${r.rx}" ry="${r.ry}" transform="rotate(${r.rot} ${X(r.lon).toFixed(1)} ${Y(r.lat).toFixed(1)})" fill="${lv[r.lv-1]}" fill-opacity="${.45+r.lv*.12}"/>`});
+svg+=`</g>
+<g id="g-build" clip-path="url(#cc)"></g><g id="g-farm" clip-path="url(#cc)"></g><g id="g-no" clip-path="url(#cc)"></g>
+<g id="g-water" clip-path="url(#cc)" fill="none" stroke="var(--water)" stroke-opacity=".8" stroke-linecap="round" stroke-linejoin="round">
+<path d="${line(volta)}" stroke-width="11"/><path d="${line(oti)}" stroke-width="7"/><path d="${line(afram)}" stroke-width="7"/>
+<circle cx="${X(-1.41).toFixed(1)}" cy="${Y(6.50).toFixed(1)}" r="4" fill="var(--water)" fill-opacity=".8" stroke="none"/></g>
+<polygon points="${poly(outline)}" fill="none" stroke="var(--ink)" stroke-opacity=".75" stroke-width="1.4"/>
+<g id="g-ring"></g><g id="g-sites"></g><g id="g-labels" style="display:none"></g>`;
+
+const sc=kmToPx(100);
+svg+=`<g font-family="var(--font-mono)" fill="var(--ink)" fill-opacity=".8">
+<path d="M24 ${H-28} v7 h${sc.toFixed(1)} v-7" fill="none" stroke="var(--ink)" stroke-opacity=".6" stroke-width="1.2"/>
+<text x="24" y="${H-34}" font-size="10">100 km</text>
+<text x="${W-16}" y="34" font-size="10" text-anchor="end">N &#8593;</text></g>`;
+document.getElementById('map').innerHTML=svg;
+
+suit.forEach(z=>{document.getElementById('g-'+z.k).insertAdjacentHTML('beforeend',
+  `<polygon points="${poly(z.p)}" fill="url(#p-${z.k})" stroke="${fit[z.k].c}" stroke-opacity=".5" stroke-width="1"/>`)});
+document.getElementById('g-no').insertAdjacentHTML('beforeend',
+  `<path d="${line(volta)}" fill="none" stroke="url(#p-no)" stroke-width="24" stroke-linecap="round"/>`);
+
+const gs=document.getElementById('g-sites'),gl=document.getElementById('g-labels'),gr=document.getElementById('g-ring');
+sites.forEach((s,i)=>{
+  const x=X(s.lon).toFixed(1),y=Y(s.lat).toFixed(1),c=cats[s.k].c;
+  gs.insertAdjacentHTML('beforeend',`<g class="site" data-i="${i}" tabindex="0" role="button" aria-label="${s.n}, ${cats[s.k].n.replace('&amp;','and')}"><circle class="hit" cx="${x}" cy="${y}" r="13"/><circle class="mk" cx="${x}" cy="${y}" r="5.6" fill="${c}" stroke="var(--paper)" stroke-opacity=".9" stroke-width="1.5"/></g>`);
+  gl.insertAdjacentHTML('beforeend',`<text class="tip" x="${(+x+9)}" y="${(+y+3.5)}">${s.n}</text>`);
+});
+
+const lg=document.getElementById('legend');
+Object.entries(cats).forEach(([k,v])=>{
+  lg.insertAdjacentHTML('beforeend',`<div><span class="dot" style="background:${v.c}"></span>${v.n}<span class="count">${sites.filter(s=>s.k===k).length}</span></div>`);
+});
+
+let sel=0,ringKm=50;
+const det=document.getElementById('detail');
+function draw(){
+  const s=sites[sel];
+  det.innerHTML=`<p class="nm">${s.n}</p><p class="ty">${cats[s.k].n}</p><p>${s.note}</p>
+  <dl><dt>Latitude</dt><dd>${s.lat.toFixed(2)}&deg; N</dd><dt>Longitude</dt><dd>${Math.abs(s.lon).toFixed(2)}&deg; ${s.lon<0?'W':'E'}</dd><dt>Host</dt><dd style="font-family:var(--font-body)">${s.r}</dd></dl>
+  <div class="ring-row"><label for="ring">Ring</label><input type="range" id="ring" min="10" max="200" step="10" value="${ringKm}"><span class="ring-val">${ringKm} km</span></div>`;
+  document.getElementById('ring').addEventListener('input',e=>{ringKm=+e.target.value;draw()});
+  document.querySelectorAll('.site').forEach(g=>g.classList.toggle('on',+g.dataset.i===sel));
+  gr.innerHTML=document.getElementById('l-ring').checked
+    ? `<circle cx="${X(s.lon).toFixed(1)}" cy="${Y(s.lat).toFixed(1)}" r="${kmToPx(ringKm).toFixed(1)}" fill="${cats[s.k].c}" fill-opacity=".10" stroke="${cats[s.k].c}" stroke-opacity=".7" stroke-width="1" stroke-dasharray="4 3"/>` : '';
+}
+document.querySelectorAll('.site').forEach(g=>{
+  const pick=()=>{sel=+g.dataset.i;draw()};
+  g.addEventListener('click',pick);
+  g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick()}});
+});
+const tog=(id,el)=>document.getElementById(id).addEventListener('change',e=>{document.getElementById(el).style.display=e.target.checked?'':'none'});
+tog('l-build','g-build');tog('l-farm','g-farm');tog('l-no','g-no');
+tog('l-relief','g-relief');tog('l-water','g-water');tog('l-sites','g-sites');tog('l-labels','g-labels');
+document.getElementById('l-ring').addEventListener('change',draw);
+draw();
+</script>

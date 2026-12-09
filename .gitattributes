@@ -1,0 +1,8 @@
+# Keep published data and model inputs byte-identical across checkouts.
+app/public/data/** -text
+*.geojson -text
+*.pmtiles binary
+pipeline/sources.yaml -text
+pipeline/suitability.yaml -text
+pipeline/A1/sources.yaml -text
+pipeline/A5/suitability.yaml -text

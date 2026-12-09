@@ -1,0 +1,204 @@
+{
+  "buffer_m": 10000,
+  "duplicate_radius_m": 2000,
+  "duplicates": {
+    "usgs-africa-minerals-ghd002": [
+      {
+        "distance_m": 203.3,
+        "id": "usgs-mrds-10232109"
+      }
+    ],
+    "usgs-africa-minerals-ghd003": [
+      {
+        "distance_m": 200.3,
+        "id": "usgs-mrds-10256038"
+      }
+    ],
+    "usgs-africa-minerals-ghd006": [
+      {
+        "distance_m": 1573.6,
+        "id": "usgs-mrds-10280522"
+      }
+    ],
+    "usgs-africa-minerals-ghd010": [
+      {
+        "distance_m": 206.1,
+        "id": "usgs-mrds-10255843"
+      }
+    ],
+    "usgs-africa-minerals-ghd011": [
+      {
+        "distance_m": 203.9,
+        "id": "usgs-mrds-10207669"
+      }
+    ],
+    "usgs-africa-minerals-ghd012": [
+      {
+        "distance_m": 201.3,
+        "id": "usgs-mrds-10166945"
+      }
+    ],
+    "usgs-africa-minerals-ghd013": [
+      {
+        "distance_m": 206.8,
+        "id": "usgs-mrds-10081076"
+      }
+    ],
+    "usgs-africa-minerals-ghd015": [
+      {
+        "distance_m": 207.5,
+        "id": "usgs-mrds-10081074"
+      }
+    ],
+    "usgs-africa-minerals-ghd016": [
+      {
+        "distance_m": 207.5,
+        "id": "usgs-mrds-10280373"
+      }
+    ],
+    "usgs-africa-minerals-ghd017": [
+      {
+        "distance_m": 202.5,
+        "id": "usgs-mrds-10081075"
+      }
+    ],
+    "usgs-mrds-10024435": [
+      {
+        "distance_m": 0.0,
+        "id": "usgs-mrds-10079683"
+      }
+    ]
+  },
+  "excluded": {
+    "usgs-africa-minerals-ghd001": "Tema corresponds to the aluminum processing location in MRDS.",
+    "usgs-africa-minerals-ghd022": "Repeated regional fallback position inherited from an upstream inventory.",
+    "usgs-africa-minerals-ghx001": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx002": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx003": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx004": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx005": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx006": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx007": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx008": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx009": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx010": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx011": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx012": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx013": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx014": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx015": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx016": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx017": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx018": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx019": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx020": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx021": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx022": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx023": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx024": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx025": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx026": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx027": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx028": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx029": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx030": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx031": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx032": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx033": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx034": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx035": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx036": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx037": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx038": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx039": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx040": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx041": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx042": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx043": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx044": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx045": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx046": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx047": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx048": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx049": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx050": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx051": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx052": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx053": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx054": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx055": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx056": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx057": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx058": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx059": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx060": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx061": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx062": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx063": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx064": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx065": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx066": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx067": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx068": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx069": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx070": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx071": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx072": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx073": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx074": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx075": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx076": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-africa-minerals-ghx077": "Unpublished WMED lineage. Point-level origin in an eligible location source is unverified.",
+    "usgs-mrds-10003802": "Repeated regional fallback position.",
+    "usgs-mrds-10003803": "Repeated regional fallback position.",
+    "usgs-mrds-10003804": "Repeated regional fallback position.",
+    "usgs-mrds-10003805": "Repeated regional fallback position.",
+    "usgs-mrds-10003806": "Repeated regional fallback position.",
+    "usgs-mrds-10003807": "Repeated regional fallback position.",
+    "usgs-mrds-10003808": "Repeated regional fallback position.",
+    "usgs-mrds-10003809": "Repeated regional fallback position.",
+    "usgs-mrds-10003811": "Repeated regional fallback position.",
+    "usgs-mrds-10003813": "Repeated regional fallback position.",
+    "usgs-mrds-10003814": "Repeated regional fallback position.",
+    "usgs-mrds-10003815": "Repeated regional fallback position.",
+    "usgs-mrds-10003816": "Repeated regional fallback position.",
+    "usgs-mrds-10003817": "Repeated regional fallback position.",
+    "usgs-mrds-10003818": "Repeated regional fallback position.",
+    "usgs-mrds-10003820": "Repeated regional fallback position.",
+    "usgs-mrds-10003821": "Repeated regional fallback position.",
+    "usgs-mrds-10003822": "Repeated regional fallback position.",
+    "usgs-mrds-10003823": "Repeated regional fallback position.",
+    "usgs-mrds-10021522": "Repeated regional fallback position.",
+    "usgs-mrds-10021523": "Repeated regional fallback position.",
+    "usgs-mrds-10022458": "Repeated regional fallback position.",
+    "usgs-mrds-10022467": "Repeated regional fallback position.",
+    "usgs-mrds-10022468": "Repeated regional fallback position.",
+    "usgs-mrds-10022491": "Repeated regional fallback position.",
+    "usgs-mrds-10022516": "Repeated regional fallback position.",
+    "usgs-mrds-10022517": "Repeated regional fallback position.",
+    "usgs-mrds-10022540": "Repeated regional fallback position.",
+    "usgs-mrds-10022559": "Repeated regional fallback position.",
+    "usgs-mrds-10038681": "Detail page locates the town of Axim using a gazetteer.",
+    "usgs-mrds-10038877": "Unnamed occurrence.",
+    "usgs-mrds-10090202": "Repeated regional fallback position.",
+    "usgs-mrds-10093350": "Detail page locates the Gold Coast using a gazetteer.",
+    "usgs-mrds-10111315": "Repeated regional fallback position.",
+    "usgs-mrds-10111316": "Repeated regional fallback position.",
+    "usgs-mrds-10134606": "MRDS classifies this record as a processing plant.",
+    "usgs-mrds-10135107": "MRDS classifies this record as a processing plant.",
+    "usgs-mrds-10158612": "MRDS classifies this record as a processing plant.",
+    "usgs-mrds-10159052": "Unresolved shared position among differently named records.",
+    "usgs-mrds-10183486": "Detail page locates the town of Bole.",
+    "usgs-mrds-10183516": "MRDS classifies this record as a processing plant.",
+    "usgs-mrds-10208085": "Source did not identify a supported primary commodity.",
+    "usgs-mrds-10208086": "MRDS classifies this record as a processing plant.",
+    "usgs-mrds-10255887": "Detail page locates the town of Bibiani.",
+    "usgs-mrds-10280142": "Unresolved shared position among differently named records."
+  },
+  "metric_crs": "EPSG:32630",
+  "outside_unbuffered_border": {},
+  "selected_by_source": {
+    "usgs-africa-minerals": 20,
+    "usgs-mrds": 16
+  }
+}

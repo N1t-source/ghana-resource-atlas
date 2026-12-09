@@ -1,0 +1,264 @@
+{
+  "border_buffer_m": 10000,
+  "commodity_groups": {
+    "bauxite": 7,
+    "critical": 3,
+    "ferrous": 8,
+    "gold": 18
+  },
+  "duplicate_radius_m": 2000,
+  "features": 36,
+  "links": [
+    {
+      "final_url": "https://www.sciencebase.gov/catalog/item/607611a9d34e018b3201cbbf",
+      "http_status": 200,
+      "records": [
+        "Akwatia",
+        "Ashanti",
+        "Awaso",
+        "Bogosu",
+        "Dunkwa Alluvial Operations",
+        "Iduapriem",
+        "Kalimbi Hill",
+        "Kibi",
+        "Kibi Atewa",
+        "Kokobin",
+        "Konongo/Obenemase/Pepe",
+        "Mount Ejuanema",
+        "Nsuta",
+        "Nyinahin",
+        "Odumase",
+        "Prestea",
+        "Sansu",
+        "Sefwi",
+        "Tarkwa",
+        "Teberebie"
+      ],
+      "url": "https://doi.org/10.5066/P97EQWXP"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10003810",
+      "http_status": 200,
+      "records": [
+        "Buabinso"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10003810"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10003812",
+      "http_status": 200,
+      "records": [
+        "Chichiwere-Tinte Hills"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10003812"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10021368",
+      "http_status": 200,
+      "records": [
+        "Odumase"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10021368"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10024435",
+      "http_status": 200,
+      "records": [
+        "Nsuta Mine"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10024435"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10038682",
+      "http_status": 200,
+      "records": [
+        "Winneba"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10038682"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10079683",
+      "http_status": 200,
+      "records": [
+        "Nsuta"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10079683"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10081074",
+      "http_status": 200,
+      "records": [
+        "Tarkwa"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10081074"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10081075",
+      "http_status": 200,
+      "records": [
+        "Ashanti"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10081075"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10081076",
+      "http_status": 200,
+      "records": [
+        "Prestea"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10081076"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10134961",
+      "http_status": 200,
+      "records": [
+        "Whowisu Opon Mansi"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10134961"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10135167",
+      "http_status": 200,
+      "records": [
+        "Esaase Concession/Bonte Placer Proj"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10135167"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10158869",
+      "http_status": 200,
+      "records": [
+        "Bokitiso Concession Ayanfuri"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10158869"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10166945",
+      "http_status": 200,
+      "records": [
+        "Konongo/Obenemase/Pepe"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10166945"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10183016",
+      "http_status": 200,
+      "records": [
+        "Mampon/Dunkwa Exploration Property"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10183016"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10183211",
+      "http_status": 200,
+      "records": [
+        "Brumasi-Buesichem"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10183211"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10183414",
+      "http_status": 200,
+      "records": [
+        "Prestea"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10183414"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10207669",
+      "http_status": 200,
+      "records": [
+        "Dunkwa Alluvial Operations"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10207669"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10232109",
+      "http_status": 200,
+      "records": [
+        "Kibi Atewa"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10232109"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10255843",
+      "http_status": 200,
+      "records": [
+        "Bogosu Gold Project"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10255843"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10256002",
+      "http_status": 200,
+      "records": [
+        "Nsutu"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10256002"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10256038",
+      "http_status": 200,
+      "records": [
+        "Nyinahin"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10256038"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10280373",
+      "http_status": 200,
+      "records": [
+        "Teberebie Project"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10280373"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10280522",
+      "http_status": 200,
+      "records": [
+        "Awaso"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10280522"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10304565",
+      "http_status": 200,
+      "records": [
+        "Goldenrae Alluvial Project"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10304565"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10304629",
+      "http_status": 200,
+      "records": [
+        "Tlekeu-Bokazo"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10304629"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10304835",
+      "http_status": 200,
+      "records": [
+        "Abosso"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=10304835"
+    },
+    {
+      "final_url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=60001589",
+      "http_status": 200,
+      "records": [
+        "Awaso Deposits"
+      ],
+      "url": "https://mrdata.usgs.gov/mrds/show-mrds.php?dep_id=60001589"
+    }
+  ],
+  "links_checked_at": "2026-12-09T01:24:58+00:00",
+  "sha256": "f02533bcade914de796880f25cb386e61919154409d8c25b4a9f2503f354a3b0",
+  "source_records": 47,
+  "status_counts": {
+    "exploration": 8,
+    "occurrence": 28
+  },
+  "unique_source_urls": 28
+}

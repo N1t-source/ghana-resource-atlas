@@ -1,0 +1,3581 @@
+schema_version: 1
+date_standard: UTC calendar dates. checked is a metadata or endpoint verification date; retrieved means the body
+  was downloaded or streamed to compute its checksum.
+raw_path: pipeline/raw/{source_id}/{path}
+sources:
+  copernicus-dem:
+    state: selected
+    version: GLO-30 Public AWS 2021 release
+    roles:
+    - terrain
+    - slope
+    source_url: https://registry.opendata.aws/copernicus-dem/
+    license: Copernicus DEM GLO-30 public license
+    license_url: https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf
+    checked: '2026-12-09'
+    notes: Public digital surface model, elevations in meters relative to EGM2008. The pinned tile list was intersected
+      with the ADM0 geometry and a conservatively expanded degree bounding box for each tile. N04 W004 is absent
+      from the provider inventory. Confirm the Ghana and buffered land coverage during mosaic validation.
+    files:
+    - path: Copernicus_DSM_COG_10_N04_00_W003_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N04_00_W003_00_DEM/Copernicus_DSM_COG_10_N04_00_W003_00_DEM.tif
+      bytes: 3982062
+      checksum:
+        algorithm: md5
+        value: 9c690a8044e237f2ea84209e0fc75331
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"9c690a8044e237f2ea84209e0fc75331"'
+    - path: Copernicus_DSM_COG_10_N04_00_W002_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N04_00_W002_00_DEM/Copernicus_DSM_COG_10_N04_00_W002_00_DEM.tif
+      bytes: 2702671
+      checksum:
+        algorithm: md5
+        value: 6dcd8158b25a08cfac777dab58613ecb
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"6dcd8158b25a08cfac777dab58613ecb"'
+    - path: Copernicus_DSM_COG_10_N05_00_W004_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N05_00_W004_00_DEM/Copernicus_DSM_COG_10_N05_00_W004_00_DEM.tif
+      bytes: 41118176
+      checksum:
+        algorithm: md5
+        value: cc0bacf5286ed1fdfcdaca23a35d1a26
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"cc0bacf5286ed1fdfcdaca23a35d1a26"'
+    - path: Copernicus_DSM_COG_10_N05_00_W003_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N05_00_W003_00_DEM/Copernicus_DSM_COG_10_N05_00_W003_00_DEM.tif
+      bytes: 50738673
+      checksum:
+        algorithm: md5
+        value: c6e4f5a8f2ad9cb750628caaba4df94c
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"c6e4f5a8f2ad9cb750628caaba4df94c"'
+    - path: Copernicus_DSM_COG_10_N05_00_W002_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N05_00_W002_00_DEM/Copernicus_DSM_COG_10_N05_00_W002_00_DEM.tif
+      bytes: 46937734
+      checksum:
+        algorithm: md5
+        value: 0578f73b92820d9dd577d236f8a9d415
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"0578f73b92820d9dd577d236f8a9d415"'
+    - path: Copernicus_DSM_COG_10_N05_00_W001_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N05_00_W001_00_DEM/Copernicus_DSM_COG_10_N05_00_W001_00_DEM.tif
+      bytes: 29649343
+      checksum:
+        algorithm: md5
+        value: 88398124d524ac3dc4e78239fdfb1082
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"88398124d524ac3dc4e78239fdfb1082"'
+    - path: Copernicus_DSM_COG_10_N05_00_E000_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N05_00_E000_00_DEM/Copernicus_DSM_COG_10_N05_00_E000_00_DEM.tif
+      bytes: 10975203
+      checksum:
+        algorithm: md5
+        value: 2c0eb8b4df85871cad35673be6dcfc96
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"2c0eb8b4df85871cad35673be6dcfc96"'
+    - path: Copernicus_DSM_COG_10_N05_00_E001_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N05_00_E001_00_DEM/Copernicus_DSM_COG_10_N05_00_E001_00_DEM.tif
+      bytes: 150723
+      checksum:
+        algorithm: md5
+        value: d067088e954ae8e9060b25e8234c5291
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"d067088e954ae8e9060b25e8234c5291"'
+    - path: Copernicus_DSM_COG_10_N06_00_W004_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N06_00_W004_00_DEM/Copernicus_DSM_COG_10_N06_00_W004_00_DEM.tif
+      bytes: 47736363
+      checksum:
+        algorithm: md5
+        value: de112beb7c2aa0c28e1de2ec73330c16
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"de112beb7c2aa0c28e1de2ec73330c16"'
+    - path: Copernicus_DSM_COG_10_N06_00_W003_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N06_00_W003_00_DEM/Copernicus_DSM_COG_10_N06_00_W003_00_DEM.tif
+      bytes: 47126924
+      checksum:
+        algorithm: md5
+        value: 0ccf668ceef5469890dfbaffa42f2584
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"0ccf668ceef5469890dfbaffa42f2584"'
+    - path: Copernicus_DSM_COG_10_N06_00_W002_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N06_00_W002_00_DEM/Copernicus_DSM_COG_10_N06_00_W002_00_DEM.tif
+      bytes: 46539942
+      checksum:
+        algorithm: md5
+        value: 43825b0536224cbd3c6b99d157993806
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"43825b0536224cbd3c6b99d157993806"'
+    - path: Copernicus_DSM_COG_10_N06_00_W001_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N06_00_W001_00_DEM/Copernicus_DSM_COG_10_N06_00_W001_00_DEM.tif
+      bytes: 41734868
+      checksum:
+        algorithm: md5
+        value: b1ec8aaeacbf0dee3cfd724f4e0fcc99
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"b1ec8aaeacbf0dee3cfd724f4e0fcc99"'
+    - path: Copernicus_DSM_COG_10_N06_00_E000_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N06_00_E000_00_DEM/Copernicus_DSM_COG_10_N06_00_E000_00_DEM.tif
+      bytes: 42623178
+      checksum:
+        algorithm: md5
+        value: a68629a0e43437b16b1e253d4378d62f
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"a68629a0e43437b16b1e253d4378d62f"'
+    - path: Copernicus_DSM_COG_10_N06_00_E001_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N06_00_E001_00_DEM/Copernicus_DSM_COG_10_N06_00_E001_00_DEM.tif
+      bytes: 38930648
+      checksum:
+        algorithm: md5
+        value: 9f25affa3b73fcaa1264110bd69084d9
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"9f25affa3b73fcaa1264110bd69084d9"'
+    - path: Copernicus_DSM_COG_10_N07_00_W004_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N07_00_W004_00_DEM/Copernicus_DSM_COG_10_N07_00_W004_00_DEM.tif
+      bytes: 45935212
+      checksum:
+        algorithm: md5
+        value: 0dea2dd0e10a1a6f7ac6e69d5a32e8c6
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"0dea2dd0e10a1a6f7ac6e69d5a32e8c6"'
+    - path: Copernicus_DSM_COG_10_N07_00_W003_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N07_00_W003_00_DEM/Copernicus_DSM_COG_10_N07_00_W003_00_DEM.tif
+      bytes: 44098919
+      checksum:
+        algorithm: md5
+        value: 04560037a8452ae0814def2fd53183bd
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"04560037a8452ae0814def2fd53183bd"'
+    - path: Copernicus_DSM_COG_10_N07_00_W002_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N07_00_W002_00_DEM/Copernicus_DSM_COG_10_N07_00_W002_00_DEM.tif
+      bytes: 44086017
+      checksum:
+        algorithm: md5
+        value: 8181cac51cc375dca2f702b4b4b1da2a
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"8181cac51cc375dca2f702b4b4b1da2a"'
+    - path: Copernicus_DSM_COG_10_N07_00_W001_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N07_00_W001_00_DEM/Copernicus_DSM_COG_10_N07_00_W001_00_DEM.tif
+      bytes: 43641073
+      checksum:
+        algorithm: md5
+        value: f5c8ec8657fc53a1b923c43df396f837
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"f5c8ec8657fc53a1b923c43df396f837"'
+    - path: Copernicus_DSM_COG_10_N07_00_E000_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N07_00_E000_00_DEM/Copernicus_DSM_COG_10_N07_00_E000_00_DEM.tif
+      bytes: 38541715
+      checksum:
+        algorithm: md5
+        value: d17aa521e0a31d661eeba7d340246c6d
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"d17aa521e0a31d661eeba7d340246c6d"'
+    - path: Copernicus_DSM_COG_10_N08_00_W003_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N08_00_W003_00_DEM/Copernicus_DSM_COG_10_N08_00_W003_00_DEM.tif
+      bytes: 42409506
+      checksum:
+        algorithm: md5
+        value: a14aefdab86814b57b7a6f1fee5e6a2b
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"a14aefdab86814b57b7a6f1fee5e6a2b"'
+    - path: Copernicus_DSM_COG_10_N08_00_W002_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N08_00_W002_00_DEM/Copernicus_DSM_COG_10_N08_00_W002_00_DEM.tif
+      bytes: 44128819
+      checksum:
+        algorithm: md5
+        value: 38770f8c303e96c8329f2c2d409d973d
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"38770f8c303e96c8329f2c2d409d973d"'
+    - path: Copernicus_DSM_COG_10_N08_00_W001_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N08_00_W001_00_DEM/Copernicus_DSM_COG_10_N08_00_W001_00_DEM.tif
+      bytes: 39135937
+      checksum:
+        algorithm: md5
+        value: 6c42573be94d64388a0d3ad5513b6aee
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"6c42573be94d64388a0d3ad5513b6aee"'
+    - path: Copernicus_DSM_COG_10_N08_00_E000_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N08_00_E000_00_DEM/Copernicus_DSM_COG_10_N08_00_E000_00_DEM.tif
+      bytes: 43408750
+      checksum:
+        algorithm: md5
+        value: 342c1e94509318f196101a4783548f0e
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"342c1e94509318f196101a4783548f0e"'
+    - path: Copernicus_DSM_COG_10_N09_00_W003_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N09_00_W003_00_DEM/Copernicus_DSM_COG_10_N09_00_W003_00_DEM.tif
+      bytes: 41958007
+      checksum:
+        algorithm: md5
+        value: c758d0f3192920e98534985363d495d0
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"c758d0f3192920e98534985363d495d0"'
+    - path: Copernicus_DSM_COG_10_N09_00_W002_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N09_00_W002_00_DEM/Copernicus_DSM_COG_10_N09_00_W002_00_DEM.tif
+      bytes: 43441257
+      checksum:
+        algorithm: md5
+        value: f36e74ab8d22a9fa8f2eba53c1b219b7
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"f36e74ab8d22a9fa8f2eba53c1b219b7"'
+    - path: Copernicus_DSM_COG_10_N09_00_W001_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N09_00_W001_00_DEM/Copernicus_DSM_COG_10_N09_00_W001_00_DEM.tif
+      bytes: 42194767
+      checksum:
+        algorithm: md5
+        value: 03b57c0f2e883a9e848c86dce2b922ce
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"03b57c0f2e883a9e848c86dce2b922ce"'
+    - path: Copernicus_DSM_COG_10_N09_00_E000_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N09_00_E000_00_DEM/Copernicus_DSM_COG_10_N09_00_E000_00_DEM.tif
+      bytes: 43375857
+      checksum:
+        algorithm: md5
+        value: 3d4a3c6302c78044d809d33187a27767
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"3d4a3c6302c78044d809d33187a27767"'
+    - path: Copernicus_DSM_COG_10_N10_00_W004_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N10_00_W004_00_DEM/Copernicus_DSM_COG_10_N10_00_W004_00_DEM.tif
+      bytes: 41513822
+      checksum:
+        algorithm: md5
+        value: 8701f0686dda536d33122661d2ca565e
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"8701f0686dda536d33122661d2ca565e"'
+    - path: Copernicus_DSM_COG_10_N10_00_W003_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N10_00_W003_00_DEM/Copernicus_DSM_COG_10_N10_00_W003_00_DEM.tif
+      bytes: 41080038
+      checksum:
+        algorithm: md5
+        value: d7264415be59ce405ff28d5728d0960b
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"d7264415be59ce405ff28d5728d0960b"'
+    - path: Copernicus_DSM_COG_10_N10_00_W002_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N10_00_W002_00_DEM/Copernicus_DSM_COG_10_N10_00_W002_00_DEM.tif
+      bytes: 42377785
+      checksum:
+        algorithm: md5
+        value: d9bcdea45552d085c934d10a096e6aee
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"d9bcdea45552d085c934d10a096e6aee"'
+    - path: Copernicus_DSM_COG_10_N10_00_W001_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N10_00_W001_00_DEM/Copernicus_DSM_COG_10_N10_00_W001_00_DEM.tif
+      bytes: 42354060
+      checksum:
+        algorithm: md5
+        value: c1253ee52a38b36cbe154b02e6cfbea2
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"c1253ee52a38b36cbe154b02e6cfbea2"'
+    - path: Copernicus_DSM_COG_10_N10_00_E000_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N10_00_E000_00_DEM/Copernicus_DSM_COG_10_N10_00_E000_00_DEM.tif
+      bytes: 42109675
+      checksum:
+        algorithm: md5
+        value: 4d0e255e51bb3a4c02f4f136ba365d43
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"4d0e255e51bb3a4c02f4f136ba365d43"'
+    - path: Copernicus_DSM_COG_10_N11_00_W003_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N11_00_W003_00_DEM/Copernicus_DSM_COG_10_N11_00_W003_00_DEM.tif
+      bytes: 40349076
+      checksum:
+        algorithm: md5
+        value: 6e8f28e6d1da117d5589125a8d66eeb8
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"6e8f28e6d1da117d5589125a8d66eeb8"'
+    - path: Copernicus_DSM_COG_10_N11_00_W002_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N11_00_W002_00_DEM/Copernicus_DSM_COG_10_N11_00_W002_00_DEM.tif
+      bytes: 40208138
+      checksum:
+        algorithm: md5
+        value: a7b17c80c7a210419953165d64017629
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"a7b17c80c7a210419953165d64017629"'
+    - path: Copernicus_DSM_COG_10_N11_00_W001_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N11_00_W001_00_DEM/Copernicus_DSM_COG_10_N11_00_W001_00_DEM.tif
+      bytes: 41058749
+      checksum:
+        algorithm: md5
+        value: 880c0c0afc70e4bf07222c12fa3273dd
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"880c0c0afc70e4bf07222c12fa3273dd"'
+    - path: Copernicus_DSM_COG_10_N11_00_E000_00_DEM.tif
+      url: https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N11_00_E000_00_DEM/Copernicus_DSM_COG_10_N11_00_E000_00_DEM.tif
+      bytes: 41030671
+      checksum:
+        algorithm: md5
+        value: e83cf704415f0a7274e61a10665962ff
+        provenance: Amazon S3 single-part object ETag
+      format: GeoTIFF
+      http_status: 200
+      etag: '"e83cf704415f0a7274e61a10665962ff"'
+  ghana-adm0:
+    state: selected
+    version: geoBoundaries gbOpen snapshot 1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc; 2007
+      boundary
+    roles:
+    - national-border
+    source_url: https://www.geoboundaries.org/api/current/gbOpen/GHA/ADM0/
+    license: Public domain
+    license_url: https://purl.stanford.edu/rh271yg5585
+    checked: '2026-12-09'
+    notes: Single valid Ghana feature. Includes inland water. Keep attribution to geoBoundaries and Stanford Digital
+      Repository.
+    files:
+    - path: geoBoundaries-GHA-ADM0.geojson
+      url: https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GHA/ADM0/geoBoundaries-GHA-ADM0.geojson
+      bytes: 75894
+      checksum:
+        algorithm: sha256
+        value: e8150ef38bc35c42a14f526e7b92849d7d0fc8c9af333fbfc4c32e32a9af16b4
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoJSON
+      http_status: 200
+      etag: '"61e73abbff90fb068852964c63fa6520"'
+  ghana-adm1:
+    state: selected
+    version: HDX COD-AB v01, boundaries dated 2026-01-23, GeoJSON archive updated 2026-12-08
+    roles:
+    - region-boundaries
+    source_url: https://data.humdata.org/dataset/cod-ab-gha
+    license: CC BY 3.0 IGO
+    license_url: https://creativecommons.org/licenses/by/3.0/igo/
+    checked: '2026-12-09'
+    notes: Use gha_admin1.geojson from this archive for its 16 regions. The selected Ghana ADM0 and ADM2 come from
+      separate records. Avoid assuming topological agreement between publishers or reference years.
+    files:
+    - path: gha_admin_boundaries.geojson.zip
+      url: https://data.humdata.org/dataset/dc4c17cf-59d9-478c-b2b7-acd889241194/resource/5fba52fa-faca-4d06-bafb-6cfc6485c553/download/gha_admin_boundaries.geojson.zip
+      bytes: 14329062
+      checksum:
+        algorithm: sha256
+        value: 597d13cb799b7cbb2fa2f7d7533498012810f823d162fff233867cc2ce661af5
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoJSON ZIP
+      http_status: 200
+  ghana-adm2:
+    state: selected
+    version: geoBoundaries gbOpen snapshot 1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc; 2019
+      districts
+    roles:
+    - district-boundaries
+    source_url: https://www.geoboundaries.org/api/current/gbOpen/GHA/ADM2/
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    checked: '2026-12-09'
+    notes: Source metadata reports 260 districts. Ghana Statistical Service and USAID Ghana HPNO are credited.
+    files:
+    - path: geoBoundaries-GHA-ADM2.geojson
+      url: https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GHA/ADM2/geoBoundaries-GHA-ADM2.geojson
+      bytes: 27505966
+      checksum:
+        algorithm: sha256
+        value: 389cc0512e22270bc48bdd8092e85b9fc4e423019a65bc54b825920c52d60a3f
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoJSON
+      http_status: 200
+      etag: '"0c6be16e8b20ea98ac8709482b31d935-2"'
+  osm-ghana:
+    state: selected
+    version: Geofabrik Ghana snapshot 2026-01-01
+    roles:
+    - basemap
+    - roads
+    - settlements
+    - rivers
+    source_url: https://www.openstreetmap.org/copyright
+    license: ODbL 1.0
+    license_url: https://opendatacommons.org/licenses/odbl/1-0/
+    checked: '2026-12-09'
+    notes: Use only the public Geofabrik extract. ODbL obligations apply to adapted database distribution, including
+      relevant downloadable vector assets.
+    files:
+    - path: ghana-260101.osm.pbf
+      url: https://download.geofabrik.de/africa/ghana/ghana-260101.osm.pbf
+      bytes: 108105651
+      checksum:
+        algorithm: md5
+        value: bc1dbb9ff3252f8db5d2404edaa0315e
+        provenance: https://download.geofabrik.de/africa/ghana/ghana-260101.osm.pbf.md5
+      format: OSM PBF
+  esa-worldcover:
+    state: selected
+    version: ESA WorldCover 10 m, 2021 v200 Map
+    roles:
+    - land-cover
+    source_url: https://doi.org/10.5281/zenodo.7254221
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    checked: '2026-12-09'
+    notes: Pin the Map layer for eight 3-degree tiles intersecting the national boundary. Categoricals require categorical
+      resampling. Multipart S3 ETags are recorded solely as object identifiers.
+    files:
+    - path: ESA_WorldCover_10m_2021_v200_N03W006_Map.tif
+      url: https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N03W006_Map.tif
+      bytes: 24520635
+      checksum:
+        algorithm: sha256
+        value: 8367b25c6594c0be98a94c2b1c06c6eec0c97705818fafeccd7d6ef2dd73bdaf
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"315ec132862941faa1c54629be420a94-3"'
+    - path: ESA_WorldCover_10m_2021_v200_N03W003_Map.tif
+      url: https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N03W003_Map.tif
+      bytes: 24531225
+      checksum:
+        algorithm: sha256
+        value: 1fa95240abf2c3630851b83b57565573a43f296ee0d6c2a5205b45c27567b6d2
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"36e78819f028e096eac3b9ce1561fa87-3"'
+    - path: ESA_WorldCover_10m_2021_v200_N03E000_Map.tif
+      url: https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N03E000_Map.tif
+      bytes: 5437434
+      checksum:
+        algorithm: sha256
+        value: b4214ae3b8c4f80f5db2219c74bc22098c0b11443c58c05140206a0ffdd0c254
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"3acaff82cf7fc4582a7fd575426d50d3"'
+    - path: ESA_WorldCover_10m_2021_v200_N06W006_Map.tif
+      url: https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N06W006_Map.tif
+      bytes: 136844723
+      checksum:
+        algorithm: sha256
+        value: 9a1963286886fafe1dd0f0471b0a3600c3cb3c166dc8b90eefdd9ef353e9185a
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"f5c934e3b9bde81832ca07217e75bcdd-17"'
+    - path: ESA_WorldCover_10m_2021_v200_N06W003_Map.tif
+      url: https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N06W003_Map.tif
+      bytes: 134335721
+      checksum:
+        algorithm: sha256
+        value: 709bd7645858ea4178c711738afd5a88715d1156d5188186fb890c48a2974df0
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"bd619010a4604b3400d715fe423f1513-17"'
+    - path: ESA_WorldCover_10m_2021_v200_N06E000_Map.tif
+      url: https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N06E000_Map.tif
+      bytes: 160535863
+      checksum:
+        algorithm: sha256
+        value: 8ed44a3f8b3505dbe961d1c22ae89c08657ffe3787a37c9f1dc0b9fdf0664d87
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"2064bf7f46de2a62c62e267e96ac084d-20"'
+    - path: ESA_WorldCover_10m_2021_v200_N09W003_Map.tif
+      url: https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N09W003_Map.tif
+      bytes: 145492858
+      checksum:
+        algorithm: sha256
+        value: 96e4c77ddd1a68ba79f3be626fe650ccde3e724000320397cf1f2a115f5ef5a5
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"cc56e50ebac89e4165a926a188013ead-18"'
+    - path: ESA_WorldCover_10m_2021_v200_N09E000_Map.tif
+      url: https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N09E000_Map.tif
+      bytes: 148758007
+      checksum:
+        algorithm: sha256
+        value: c95318d5603dff0f2babf03b6c856276ca54ebb5eb635f3c636685b703a4b16b
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"44a080da5c60ce95426a0336ebc5ec31-18"'
+  isric-soilgrids:
+    state: selected
+    version: SoilGrids 2.0, RUN05, mean predictions
+    roles:
+    - soil-pH
+    - soil-organic-carbon
+    - soil-clay
+    source_url: https://doi.org/10.5194/soil-7-217-2021
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    checked: '2026-12-09'
+    notes: Mean predictions for 0–5, 5–15 and 15–30 cm. VRT URLs use ISRIC latest, so each file requires its checksum.
+      Mirror GeoTIFFs at the listed VRT-relative paths. Use native 250 m support and retain nodata. A5 owns depth
+      combination, unit conversions, and scoring.
+    files:
+    - path: phh2o_0-5cm_mean.vrt
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean.vrt
+      bytes: 3524139
+      checksum:
+        algorithm: sha256
+        value: 28bf9ceef0ee29a2d29926929b1760eddb6749b4f31ed212e8d536a226892f0d
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: VRT
+      http_status: 200
+      etag: '"10771316263-1591112287-3524139"'
+    - path: phh2o_5-15cm_mean.vrt
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean.vrt
+      bytes: 3531831
+      checksum:
+        algorithm: sha256
+        value: 13d606847b751b974d3bc86dee7bb81f3fc773d8d099f07d392a139e3c22db99
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: VRT
+      http_status: 200
+      etag: '"10770185003-1591112253-3531831"'
+    - path: phh2o_15-30cm_mean.vrt
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean.vrt
+      bytes: 3539523
+      checksum:
+        algorithm: sha256
+        value: 6eb753c6548fe9abed9e8f69ce33ab99f9d1d7eeca5d8be89072121845f14af4
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: VRT
+      http_status: 200
+      etag: '"10771316271-1591112049-3539523"'
+    - path: soc_0-5cm_mean.vrt
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean.vrt
+      bytes: 5907288
+      checksum:
+        algorithm: sha256
+        value: 5be0b42c0eb913f81eb55cda503dd5742d0d9195375adafea84c8d618aef4f5b
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: VRT
+      http_status: 200
+      etag: '"10770287658-1591112965-5907288"'
+    - path: soc_5-15cm_mean.vrt
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean.vrt
+      bytes: 5920094
+      checksum:
+        algorithm: sha256
+        value: 8eba2935815f942a36f56b53093343518a5dc67b43ec1dc3c0fb87c2117c66a5
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: VRT
+      http_status: 200
+      etag: '"10771502793-1591113045-5920094"'
+    - path: soc_15-30cm_mean.vrt
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean.vrt
+      bytes: 5933045
+      checksum:
+        algorithm: sha256
+        value: cf642cef291448879764d8f6d9628b24786d141c3fb6a7b6422d694bea37c76a
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: VRT
+      http_status: 200
+      etag: '"10770287664-1591112972-5933045"'
+    - path: clay_0-5cm_mean.vrt
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean.vrt
+      bytes: 5929079
+      checksum:
+        algorithm: sha256
+        value: ad1a77d56090bf543e3600bc48d4cd6fa80f8e1a9eb37177044de65a64848ede
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: VRT
+      http_status: 200
+      etag: '"10770761153-1591113355-5929079"'
+    - path: clay_5-15cm_mean.vrt
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean.vrt
+      bytes: 5941912
+      checksum:
+        algorithm: sha256
+        value: 8a04cf0fa771ac78bc89a6b7c76b725a2a352d4bfc1e4258231e6ba2db4f0b93
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: VRT
+      http_status: 200
+      etag: '"10771435853-1591113356-5941912"'
+    - path: clay_15-30cm_mean.vrt
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean.vrt
+      bytes: 5954882
+      checksum:
+        algorithm: sha256
+        value: fefab050b76409dd577e035988dcc9baecf72d8b6b9732e91fb604a867db585b
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: VRT
+      http_status: 200
+      etag: '"10770761158-1591113312-5954882"'
+    - path: phh2o_0-5cm_mean/tileSG-016-043/tileSG-016-043_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-016-043/tileSG-016-043_3-3.tif
+      bytes: 721913
+      checksum:
+        algorithm: sha256
+        value: 2a045bae6ba823ee59d115bb255e713fd70a9f7320705029fa0acd818e1b1e76
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778635697-1586251317-721913"'
+    - path: phh2o_0-5cm_mean/tileSG-016-043/tileSG-016-043_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-016-043/tileSG-016-043_1-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 032188354e6d7ddc8c5c759e3027249b1838a88e1761f3187e53623f8d7faa7f
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10777974782-1586243806-721911"'
+    - path: phh2o_0-5cm_mean/tileSG-016-043/tileSG-016-043_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-016-043/tileSG-016-043_2-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 6adf8942b95a4311dc85fa75a5f2fd283621b96f562ed557ae4f00a3fed57a80
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778635696-1586247502-721911"'
+    - path: phh2o_0-5cm_mean/tileSG-017-043/tileSG-017-043_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-017-043/tileSG-017-043_2-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 81b44c2ed6485a68ae869f948024723623bc7364bb4eb732b4686dd7b679b547
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778635731-1586247801-721911"'
+    - path: phh2o_0-5cm_mean/tileSG-017-043/tileSG-017-043_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-017-043/tileSG-017-043_3-3.tif
+      bytes: 514087
+      checksum:
+        algorithm: sha256
+        value: fc43f26f5cf5edea8f2330b62e20a6bb75cb4bb639b45f014858711907f3e521
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10777709277-1586249912-514087"'
+    - path: phh2o_0-5cm_mean/tileSG-017-043/tileSG-017-043_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-017-043/tileSG-017-043_1-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 032e229771c278deebe79bcb31a39dfdfda0e2bf921220ad4ffe0b4076be7bcc
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778943772-1586244039-721911"'
+    - path: phh2o_0-5cm_mean/tileSG-016-044/tileSG-016-044_1-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-016-044/tileSG-016-044_1-1.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 1d4d0bda115c296b1bd325ef541d1668385842c7efee9c03727d5dacd44c6f2a
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778635690-1586198761-721911"'
+    - path: phh2o_0-5cm_mean/tileSG-016-044/tileSG-016-044_2-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-016-044/tileSG-016-044_2-2.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 93fd9feca3847b99dac8729ca33e3e9352f05301c32d42a7e86b0da576c6e9dc
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778365083-1586203706-721911"'
+    - path: phh2o_0-5cm_mean/tileSG-016-044/tileSG-016-044_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-016-044/tileSG-016-044_3-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: ea77fee7be5ad87f808296551c9bf3088896580f84661cac46d130d03d191cc4
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778108896-1586208767-721911"'
+    - path: phh2o_0-5cm_mean/tileSG-016-044/tileSG-016-044_3-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-016-044/tileSG-016-044_3-1.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 05146b05ca829f79947e5237a71193428e24aee76801f4b929774fdde6e63084
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778365084-1586206225-721911"'
+    - path: phh2o_0-5cm_mean/tileSG-016-044/tileSG-016-044_3-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-016-044/tileSG-016-044_3-2.tif
+      bytes: 721913
+      checksum:
+        algorithm: sha256
+        value: b43279b94ceb9f1a18ed3a71b91e461db71a345f746b43c8390488b2a73e02d7
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778943645-1586207477-721913"'
+    - path: phh2o_0-5cm_mean/tileSG-016-044/tileSG-016-044_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-016-044/tileSG-016-044_2-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 05cbeb70465b13884cbcdb1caeccb82a557ea6cb34ad0c0dc6c55826caeb94da
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10777974776-1586204939-721911"'
+    - path: phh2o_0-5cm_mean/tileSG-016-044/tileSG-016-044_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-016-044/tileSG-016-044_1-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 0e16b06bbd150045fa25a33dc0ed2b4b003cbf6e706bf6c5f8cb0299b7bb90ad
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10777709256-1586201196-721911"'
+    - path: phh2o_0-5cm_mean/tileSG-016-044/tileSG-016-044_2-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-016-044/tileSG-016-044_2-1.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 06c15f33f5a6ba516346fed44dc744b06569533a9035d2de48d67b5db4881924
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778943642-1586202463-721911"'
+    - path: phh2o_0-5cm_mean/tileSG-016-044/tileSG-016-044_1-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-016-044/tileSG-016-044_1-2.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 008feeb3b7f20239f2936e0f40470bc31651ddbd21b0174220fff655aa6ffce3
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778943641-1586199949-721911"'
+    - path: phh2o_0-5cm_mean/tileSG-017-044/tileSG-017-044_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-017-044/tileSG-017-044_1-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: c85b0f3abc021c912e54a5dfe381eb763466c659d0721c56c576acc91392e8dc
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778108936-1586243734-721911"'
+    - path: phh2o_0-5cm_mean/tileSG-017-044/tileSG-017-044_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-017-044/tileSG-017-044_2-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 6a20cca55db5222b99689fae31845bcf9e90f3fc99e75afd653e5109eeaf94c0
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779104660-1586247043-721911"'
+    - path: phh2o_0-5cm_mean/tileSG-017-044/tileSG-017-044_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-017-044/tileSG-017-044_3-3.tif
+      bytes: 16689
+      checksum:
+        algorithm: sha256
+        value: 266135be04a73c5031475524ab82dfff6818d88e5580f7d233656df473d89f24
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778943793-1586248266-16689"'
+    - path: phh2o_0-5cm_mean/tileSG-017-044/tileSG-017-044_1-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-017-044/tileSG-017-044_1-2.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: bf0345592a1eb0860663d8944c15eb762a5e68a3a87e1ada68002e0aa4e6ac66
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779104658-1586242483-721911"'
+    - path: phh2o_0-5cm_mean/tileSG-017-044/tileSG-017-044_3-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-017-044/tileSG-017-044_3-1.tif
+      bytes: 589767
+      checksum:
+        algorithm: sha256
+        value: 992450d479066f04b27ffe0573d4b1a40c7a6dd275b3d29540243873cc650d1c
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779042272-1586247864-589767"'
+    - path: phh2o_0-5cm_mean/tileSG-017-044/tileSG-017-044_2-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-017-044/tileSG-017-044_2-2.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 9dc50c43d8e1632bad4f32f36a7107727981bbf3bd074bca138ae4e71ea0d7ef
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778365137-1586245999-721911"'
+    - path: phh2o_0-5cm_mean/tileSG-017-044/tileSG-017-044_1-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-017-044/tileSG-017-044_1-1.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 147f851c300807afb030943b5cbbd1239ea0a040fd587d092d9446c4f3e8b515
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779104659-1586241468-721911"'
+    - path: phh2o_0-5cm_mean/tileSG-017-044/tileSG-017-044_2-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-017-044/tileSG-017-044_2-1.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 4d76ccac45173378c923443269c87d8aa6c48af6d1959ec7bfd9d81a50b90b8d
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10777709279-1586244931-721911"'
+    - path: phh2o_0-5cm_mean/tileSG-017-044/tileSG-017-044_3-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_0-5cm_mean/tileSG-017-044/tileSG-017-044_3-2.tif
+      bytes: 341095
+      checksum:
+        algorithm: sha256
+        value: 929fb50a6a4fb885244022dfe4a68d2d5dcccd975e97383ff601ceef4af02348
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779104661-1586248171-341095"'
+    - path: phh2o_5-15cm_mean/tileSG-016-043/tileSG-016-043_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-016-043/tileSG-016-043_3-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 35a5167cff864f8a0b1876917e93a878e300dc98ea859d18d7161afc00a1e83b
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779383887-1586251318-721911"'
+    - path: phh2o_5-15cm_mean/tileSG-016-043/tileSG-016-043_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-016-043/tileSG-016-043_1-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 1ef1e566c7e435fe00211dc882dd3f0e1306e95b2366040a941584d454575ce2
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779136186-1586243807-721911"'
+    - path: phh2o_5-15cm_mean/tileSG-016-043/tileSG-016-043_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-016-043/tileSG-016-043_2-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 85e8ec9e460262d10c040282796efbf4e8f5a1129861d55e85ed21ae337b6300
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778882601-1586247503-721911"'
+    - path: phh2o_5-15cm_mean/tileSG-017-043/tileSG-017-043_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-017-043/tileSG-017-043_2-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: ff7fa0f6ffe5bc6700709f1a10842318381d34511f44dffcf56d6ee7e47abd2f
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779055555-1586247802-721911"'
+    - path: phh2o_5-15cm_mean/tileSG-017-043/tileSG-017-043_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-017-043/tileSG-017-043_3-3.tif
+      bytes: 514087
+      checksum:
+        algorithm: sha256
+        value: 086cc288798190b6683254ad9a9daed6d4a04907a57bc2a67a2a0453c2015883
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779303504-1586249913-514087"'
+    - path: phh2o_5-15cm_mean/tileSG-017-043/tileSG-017-043_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-017-043/tileSG-017-043_1-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 97cda4d8fbb993faa2980b3bae5104194761c8e5eed4db49f9aeb15c199bb640
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779055554-1586244040-721911"'
+    - path: phh2o_5-15cm_mean/tileSG-016-044/tileSG-016-044_1-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-016-044/tileSG-016-044_1-1.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 2189e04dd69445e3bfb9fc19a8e28b5f021b814180589260878da45fe6c3662f
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779623959-1586198763-721911"'
+    - path: phh2o_5-15cm_mean/tileSG-016-044/tileSG-016-044_2-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-016-044/tileSG-016-044_2-2.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 8255eeb33f893c0cf1ab1d3235bcc967e7b1f72c947a048d915491c9b9f80b1f
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10777551656-1586203708-721911"'
+    - path: phh2o_5-15cm_mean/tileSG-016-044/tileSG-016-044_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-016-044/tileSG-016-044_3-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 521b0ce645dc2a7e84aa739e24cea3452e4e591805ce8a3496052e32cf5ec10a
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779182034-1586208769-721911"'
+    - path: phh2o_5-15cm_mean/tileSG-016-044/tileSG-016-044_3-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-016-044/tileSG-016-044_3-1.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: bae916b61d122da90117fd0126dbe662ceb6f0892d25dac581314cf2588af6e6
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10777718948-1586206226-721911"'
+    - path: phh2o_5-15cm_mean/tileSG-016-044/tileSG-016-044_3-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-016-044/tileSG-016-044_3-2.tif
+      bytes: 721913
+      checksum:
+        algorithm: sha256
+        value: a73d6b9dd71695b2658ceecb93679ad0178a7f1b96f19bb6ebe82e5d206febb5
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779494991-1586207479-721913"'
+    - path: phh2o_5-15cm_mean/tileSG-016-044/tileSG-016-044_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-016-044/tileSG-016-044_2-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 921394afb0bcc19ddccfad5990c8760dfe6c700e9e5940c25e4e0b2eab1f3603
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779182033-1586204940-721911"'
+    - path: phh2o_5-15cm_mean/tileSG-016-044/tileSG-016-044_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-016-044/tileSG-016-044_1-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 25154f603641447f378d746f36766794a12c3fcac6a9a26bb84e971844836f3a
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10777551655-1586201198-721911"'
+    - path: phh2o_5-15cm_mean/tileSG-016-044/tileSG-016-044_2-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-016-044/tileSG-016-044_2-1.tif
+      bytes: 721909
+      checksum:
+        algorithm: sha256
+        value: 968ae9a85c823d0e1880fa812ed512c1766daf8c82408a2a3a22b85ee3fcdf61
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779303492-1586202465-721909"'
+    - path: phh2o_5-15cm_mean/tileSG-016-044/tileSG-016-044_1-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-016-044/tileSG-016-044_1-2.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: ff3676de0dd34acddd34cb9a896612ac5a6a51cd8e3e81a26793d65ed9ad6dc0
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10773200226-1586199951-721911"'
+    - path: phh2o_5-15cm_mean/tileSG-017-044/tileSG-017-044_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-017-044/tileSG-017-044_1-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 2e17f4b3f28a564de71f0975a23d60773002e4bbeaabe84ee6c1dc8d00f1d970
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10777718986-1586243736-721911"'
+    - path: phh2o_5-15cm_mean/tileSG-017-044/tileSG-017-044_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-017-044/tileSG-017-044_2-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 9e7af4e03140c0cdca93c7a7cb066e447a00ed030fb7098b9b56acee85ef9e87
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779248018-1586247045-721911"'
+    - path: phh2o_5-15cm_mean/tileSG-017-044/tileSG-017-044_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-017-044/tileSG-017-044_3-3.tif
+      bytes: 16689
+      checksum:
+        algorithm: sha256
+        value: 2fa877b7ca383971349cfc3581d521255a4a28bfe5bab3f41b92a6b536212482
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779136248-1586248267-16689"'
+    - path: phh2o_5-15cm_mean/tileSG-017-044/tileSG-017-044_1-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-017-044/tileSG-017-044_1-2.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: f84c2a9334f09c000c14dbb41a45be3ad777d53f602f7748bb818ba0b23eaefa
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10773200253-1586242484-721911"'
+    - path: phh2o_5-15cm_mean/tileSG-017-044/tileSG-017-044_3-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-017-044/tileSG-017-044_3-1.tif
+      bytes: 589767
+      checksum:
+        algorithm: sha256
+        value: c4d99621f1fa52f4f828388b931148ca96d934e5f59754b34a248ae4766319eb
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778882629-1586247865-589767"'
+    - path: phh2o_5-15cm_mean/tileSG-017-044/tileSG-017-044_2-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-017-044/tileSG-017-044_2-2.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 696f71ee97d1dee66abaf043e5d0368dd78e10ef0c9ac4b1b29e94997477345e
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779383964-1586246000-721911"'
+    - path: phh2o_5-15cm_mean/tileSG-017-044/tileSG-017-044_1-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-017-044/tileSG-017-044_1-1.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 860d4553948678cdbe789bdfa770ef45c3095c6021c94b384e9164829ce7cd66
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779248016-1586241469-721911"'
+    - path: phh2o_5-15cm_mean/tileSG-017-044/tileSG-017-044_2-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-017-044/tileSG-017-044_2-1.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: b861484dd472eaaba4c4de349f76bc36a989a7eeb7437c1c066a3f7209c0b844
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10777718985-1586244932-721911"'
+    - path: phh2o_5-15cm_mean/tileSG-017-044/tileSG-017-044_3-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_5-15cm_mean/tileSG-017-044/tileSG-017-044_3-2.tif
+      bytes: 341095
+      checksum:
+        algorithm: sha256
+        value: 134cb579b22a746dcf50b287db2e76e2feb11b7bc2bf0d8f086be02edbb17778
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779248020-1586248171-341095"'
+    - path: phh2o_15-30cm_mean/tileSG-016-043/tileSG-016-043_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-016-043/tileSG-016-043_3-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: d219c6031945ab3329576fb0f48efc7c9e33ff61e00a1eec4a7c9bad393ac119
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778113813-1586251320-721911"'
+    - path: phh2o_15-30cm_mean/tileSG-016-043/tileSG-016-043_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-016-043/tileSG-016-043_1-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: c2ac49d1fd42705acd544f09141a8b29e9ca4a34403e40033cc0f6422342d4ba
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778958669-1586243808-721911"'
+    - path: phh2o_15-30cm_mean/tileSG-016-043/tileSG-016-043_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-016-043/tileSG-016-043_2-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 7d0a799baa2e510495a2a416e77f6c69e34b19358bd001b84c392b486d071f08
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778370489-1586247505-721911"'
+    - path: phh2o_15-30cm_mean/tileSG-017-043/tileSG-017-043_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-017-043/tileSG-017-043_2-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 80d87ce15b68b5f4b08207f3f710c7cb87ee22d8f4f184e781c051b42fc12951
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778113891-1586247803-721911"'
+    - path: phh2o_15-30cm_mean/tileSG-017-043/tileSG-017-043_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-017-043/tileSG-017-043_3-3.tif
+      bytes: 514087
+      checksum:
+        algorithm: sha256
+        value: 1af7edca1d22214a99db1eae682de5dd42a0d452f22d63e18cc9d6e7cc4f3dbe
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779232339-1586249915-514087"'
+    - path: phh2o_15-30cm_mean/tileSG-017-043/tileSG-017-043_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-017-043/tileSG-017-043_1-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 2476ad4d8ce390723e73f3e98ae9ed802b3925216c6c219cf5e2e62d3885a642
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778113890-1586244042-721911"'
+    - path: phh2o_15-30cm_mean/tileSG-016-044/tileSG-016-044_1-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-016-044/tileSG-016-044_1-1.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 94e893bd26cebe1e48c57070361c16acc3e8000a0edeff1ce86c41271e389f91
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778958665-1586198764-721911"'
+    - path: phh2o_15-30cm_mean/tileSG-016-044/tileSG-016-044_2-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-016-044/tileSG-016-044_2-2.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: aa627e5d31bbaeebb6c9ae1c15a3553525067631b5c7d6f274f3c991ff3ebeb0
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10777841952-1586203709-721911"'
+    - path: phh2o_15-30cm_mean/tileSG-016-044/tileSG-016-044_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-016-044/tileSG-016-044_3-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: e9afa3213acc389142376ab3e86ee625408368a5dc8929f01a589209ddaab5d8
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778958668-1586208770-721911"'
+    - path: phh2o_15-30cm_mean/tileSG-016-044/tileSG-016-044_3-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-016-044/tileSG-016-044_3-1.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: d38cae7e75801cb85bcfd247bed70e0b6bbc8a313fa76ea0a1209a2bc4637517
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778124376-1586206228-721911"'
+    - path: phh2o_15-30cm_mean/tileSG-016-044/tileSG-016-044_3-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-016-044/tileSG-016-044_3-2.tif
+      bytes: 721913
+      checksum:
+        algorithm: sha256
+        value: bb76071ee1c1911e3d41352868f9a7a8327dd274e39f79be3f42347d8ba32d28
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778113812-1586207481-721913"'
+    - path: phh2o_15-30cm_mean/tileSG-016-044/tileSG-016-044_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-016-044/tileSG-016-044_2-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 68b6ef6d6d6e22ca950084032a11738507fd720cef87c1a665f104433a9213f9
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778958666-1586204941-721911"'
+    - path: phh2o_15-30cm_mean/tileSG-016-044/tileSG-016-044_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-016-044/tileSG-016-044_1-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: fbf1b598d432ec19d0f988d59ab44cf757b4ada7a4f89a676715237f74875484
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10777550191-1586201199-721911"'
+    - path: phh2o_15-30cm_mean/tileSG-016-044/tileSG-016-044_2-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-016-044/tileSG-016-044_2-1.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 67b3e81e530f9265816b9afecfc3b9980fb733a2c7a11c395a2d727e8f3841e6
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778370488-1586202466-721911"'
+    - path: phh2o_15-30cm_mean/tileSG-016-044/tileSG-016-044_1-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-016-044/tileSG-016-044_1-2.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 7f125e2ff8e6e429be1f7ecdf013385ccb427b53ebc7dec5b7541e45f6b6ced1
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778370486-1586199952-721911"'
+    - path: phh2o_15-30cm_mean/tileSG-017-044/tileSG-017-044_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-017-044/tileSG-017-044_1-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 37ca57c8c3b0bd6d8b7195cae2255e00a86ba85465158540a81103569e4dd57e
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778113887-1586243737-721911"'
+    - path: phh2o_15-30cm_mean/tileSG-017-044/tileSG-017-044_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-017-044/tileSG-017-044_2-3.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 0bb30bcce9a5b5f85e05370125599082f2cad7ff0bce0ccc513fe6b711430b8a
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10777978562-1586247046-721911"'
+    - path: phh2o_15-30cm_mean/tileSG-017-044/tileSG-017-044_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-017-044/tileSG-017-044_3-3.tif
+      bytes: 16689
+      checksum:
+        algorithm: sha256
+        value: 106f46d696b8189ae8f82d7f8eea2520922718c3fc6376284fe60bc8942d90df
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778958866-1586248267-16689"'
+    - path: phh2o_15-30cm_mean/tileSG-017-044/tileSG-017-044_1-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-017-044/tileSG-017-044_1-2.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: db055ef2e936e4813f178be095f895807a0ddcbb15cc3456a0010bf303485011
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778370557-1586242485-721911"'
+    - path: phh2o_15-30cm_mean/tileSG-017-044/tileSG-017-044_3-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-017-044/tileSG-017-044_3-1.tif
+      bytes: 589767
+      checksum:
+        algorithm: sha256
+        value: c2f9ee9dc65d1d1eca242600b49373ed6a7a2b1e1b2c7f4630a5517ae8474224
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779114695-1586247866-589767"'
+    - path: phh2o_15-30cm_mean/tileSG-017-044/tileSG-017-044_2-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-017-044/tileSG-017-044_2-2.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 217730792d27677aff86a68cd69766e38b0f0c15248c506fa6f5e38f7f8008ea
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778113889-1586246002-721911"'
+    - path: phh2o_15-30cm_mean/tileSG-017-044/tileSG-017-044_1-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-017-044/tileSG-017-044_1-1.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: e395e3e88be5f42ccc28333d09f67b38751c1b782147e72805abccb9a7cba126
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778958862-1586241471-721911"'
+    - path: phh2o_15-30cm_mean/tileSG-017-044/tileSG-017-044_2-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-017-044/tileSG-017-044_2-1.tif
+      bytes: 721911
+      checksum:
+        algorithm: sha256
+        value: 4d8607bb27a691b67a927e35719222d2a125fe001366c7a30d5b9deceb80610f
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778113888-1586244934-721911"'
+    - path: phh2o_15-30cm_mean/tileSG-017-044/tileSG-017-044_3-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/phh2o/phh2o_15-30cm_mean/tileSG-017-044/tileSG-017-044_3-2.tif
+      bytes: 341095
+      checksum:
+        algorithm: sha256
+        value: 5a1f9a1ff3beb5a56be6835b261fde24091ca5eadc709124e807df7a38b46542
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10777712139-1586248172-341095"'
+    - path: soc_0-5cm_mean/tileSG-016-043/tileSG-016-043_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-016-043/tileSG-016-043_3-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 1c2a1011384e73068dd9d4390aec3314fa4181ab5ffbe4a87a53e3eb0d9db4b9
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10780950826-1586427807-406513"'
+    - path: soc_0-5cm_mean/tileSG-016-043/tileSG-016-043_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-016-043/tileSG-016-043_1-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 83fbd0d546a956f550ae470832e04d162449946ef2f559cd1615665f6ca3d134
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781010751-1586420328-406513"'
+    - path: soc_0-5cm_mean/tileSG-016-043/tileSG-016-043_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-016-043/tileSG-016-043_2-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: efa638ca3aabe10df8d0b64a200f97c5c260dccd603a57c31a0a263a189ac0de
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10780707799-1586424001-406513"'
+    - path: soc_0-5cm_mean/tileSG-017-043/tileSG-017-043_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-017-043/tileSG-017-043_2-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 094391e1813a26803de42f42b99308ca61e89890e8abf29725a45986de3832e2
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10780950860-1586382750-406513"'
+    - path: soc_0-5cm_mean/tileSG-017-043/tileSG-017-043_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-017-043/tileSG-017-043_3-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: ed4a5f526b3b404efd5e5a10e50774bda01ecc57b7b7f7e0d464f218347ca430
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781082169-1586387583-406513"'
+    - path: soc_0-5cm_mean/tileSG-017-043/tileSG-017-043_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-017-043/tileSG-017-043_1-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 71d61f8dd1a0867987a1c27cdf03741f26d4bac021f9880cf3edbedd87edf594
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781328195-1586378977-406513"'
+    - path: soc_0-5cm_mean/tileSG-016-044/tileSG-016-044_1-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-016-044/tileSG-016-044_1-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 88fbb2d22184d9cd31dfa4496ceb6150305ff19663f40fd1d47c4b0fa1d3de1c
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10780660381-1586375817-406513"'
+    - path: soc_0-5cm_mean/tileSG-016-044/tileSG-016-044_2-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-016-044/tileSG-016-044_2-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 3c4b4050cd9243e02561e742dca0dd8c4e2d2221f378d43e781ef043b13fbddc
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10777574355-1586380470-406513"'
+    - path: soc_0-5cm_mean/tileSG-016-044/tileSG-016-044_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-016-044/tileSG-016-044_3-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 068c791757fcb90f329b2211c512dcb82706bcf65f5744df6c24890d02521986
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781328114-1586386082-406513"'
+    - path: soc_0-5cm_mean/tileSG-016-044/tileSG-016-044_3-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-016-044/tileSG-016-044_3-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: a824680f062df2a2b9ea85ce916c6e3667d027a4a42c7c5e27c2f85ad7012d13
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781082130-1586383283-406513"'
+    - path: soc_0-5cm_mean/tileSG-016-044/tileSG-016-044_3-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-016-044/tileSG-016-044_3-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 4f1126b63dc17c656aaa0a59be7ae0285893017cb7b619aa8ced2fa5cd06818a
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10778146375-1586385125-406513"'
+    - path: soc_0-5cm_mean/tileSG-016-044/tileSG-016-044_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-016-044/tileSG-016-044_2-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: e0b7427dc9675291c346676945f0f1acc54033ec9d173a8a50865f76a2806376
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10780894587-1586381411-406513"'
+    - path: soc_0-5cm_mean/tileSG-016-044/tileSG-016-044_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-016-044/tileSG-016-044_1-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 0effb9461e6c65ac0f1865e14ec8fe9562141d7f7dea2474339a0b6d74acfd01
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781082128-1586377650-406513"'
+    - path: soc_0-5cm_mean/tileSG-016-044/tileSG-016-044_2-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-016-044/tileSG-016-044_2-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 569506ba4dc7befbd1fb4402bc927a7d02156ffa6f2d6457390dd56184fefefd
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10780788761-1586379531-406513"'
+    - path: soc_0-5cm_mean/tileSG-016-044/tileSG-016-044_1-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-016-044/tileSG-016-044_1-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 9e4f5ebc88036c801c6429b6ad64cd9af71edc0d372ad648710abf9575b057d5
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779987681-1586376717-406513"'
+    - path: soc_0-5cm_mean/tileSG-017-044/tileSG-017-044_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-017-044/tileSG-017-044_1-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 89075be39d06657b0849bce56bd0c6662cd0cb2e02ec63c0530575e44e12343a
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781082175-1586378447-406513"'
+    - path: soc_0-5cm_mean/tileSG-017-044/tileSG-017-044_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-017-044/tileSG-017-044_2-3.tif
+      bytes: 406515
+      checksum:
+        algorithm: sha256
+        value: 5dec7d1f9ca53ad1e5640e43a4a44cbd05688b13b86c2c44a17d641add3adf04
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10780894622-1586381628-406515"'
+    - path: soc_0-5cm_mean/tileSG-017-044/tileSG-017-044_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-017-044/tileSG-017-044_3-3.tif
+      bytes: 384897
+      checksum:
+        algorithm: sha256
+        value: e30b4f2331b4150cda9b148c6058cb8f35da378e394bb4148f0385b01946aa9a
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10777574368-1586385084-384897"'
+    - path: soc_0-5cm_mean/tileSG-017-044/tileSG-017-044_1-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-017-044/tileSG-017-044_1-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 3ad4f20083bfe60a40a77cfdfe4f1d0260325cbf7ebe254653196c76b4932beb
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781328209-1586377679-406513"'
+    - path: soc_0-5cm_mean/tileSG-017-044/tileSG-017-044_3-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-017-044/tileSG-017-044_3-1.tif
+      bytes: 406515
+      checksum:
+        algorithm: sha256
+        value: d11ae448d2d7e34f13b6d5f8add917b57245624a8e544887645329f6cf5e2ed9
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781082177-1586383390-406515"'
+    - path: soc_0-5cm_mean/tileSG-017-044/tileSG-017-044_2-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-017-044/tileSG-017-044_2-2.tif
+      bytes: 406515
+      checksum:
+        algorithm: sha256
+        value: d7d7123ac10297a8035e1be9521bdd205a27ad6a031d00f18031c1c4296f600b
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10780788828-1586380971-406515"'
+    - path: soc_0-5cm_mean/tileSG-017-044/tileSG-017-044_1-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-017-044/tileSG-017-044_1-1.tif
+      bytes: 406515
+      checksum:
+        algorithm: sha256
+        value: 55a11cece12b51b2d3b2f96a1938e745b4da58037d299360ba69f540b64fd784
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781328210-1586376857-406515"'
+    - path: soc_0-5cm_mean/tileSG-017-044/tileSG-017-044_2-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-017-044/tileSG-017-044_2-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 5d157051b71d047ce6f0bc365dbca174e9067e8fd143534045501ab221aa69f3
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10780660410-1586380196-406513"'
+    - path: soc_0-5cm_mean/tileSG-017-044/tileSG-017-044_3-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_0-5cm_mean/tileSG-017-044/tileSG-017-044_3-2.tif
+      bytes: 406515
+      checksum:
+        algorithm: sha256
+        value: 7667a2511d7d3ff7dc8c468c08eac69c608d7f80170c7d9a47d977d640921c2f
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10780788829-1586384353-406515"'
+    - path: soc_5-15cm_mean/tileSG-016-043/tileSG-016-043_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-016-043/tileSG-016-043_3-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 0b029971198c1196b44a8fd4386941649a2f9fd5ae685eef4bb692b7a95bb968
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781539888-1586427808-406513"'
+    - path: soc_5-15cm_mean/tileSG-016-043/tileSG-016-043_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-016-043/tileSG-016-043_1-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: ea8c863f68bc34f15741a14df37959e6006af5dd197499102b054c5a3189acc1
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781272888-1586420329-406513"'
+    - path: soc_5-15cm_mean/tileSG-016-043/tileSG-016-043_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-016-043/tileSG-016-043_2-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: fed74215b41aa361b5428ca90e2863ac4b7a926ac30cfaef5e5f7737fe7a9007
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781539886-1586424002-406513"'
+    - path: soc_5-15cm_mean/tileSG-017-043/tileSG-017-043_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-017-043/tileSG-017-043_2-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: b9b4ab825a65f5cff9074be3e9435fbe667432892b6e799b3d107cf615ca261c
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779995677-1586382751-406513"'
+    - path: soc_5-15cm_mean/tileSG-017-043/tileSG-017-043_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-017-043/tileSG-017-043_3-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 8f692350602b0c1c9e116bc2259694d00a6caf7b4de7a0206608b67fc6b13047
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781378982-1586387584-406513"'
+    - path: soc_5-15cm_mean/tileSG-017-043/tileSG-017-043_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-017-043/tileSG-017-043_1-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: d1286433894d2dd0109e0de89364b3cb8875a36e096a59c7b0c1c440c8debd78
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10780969087-1586378978-406513"'
+    - path: soc_5-15cm_mean/tileSG-016-044/tileSG-016-044_1-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-016-044/tileSG-016-044_1-1.tif
+      bytes: 406511
+      checksum:
+        algorithm: sha256
+        value: e150ba24c3c6d4ad957a8a5868790a6316f873648c922573112098efebdc368d
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10779995658-1586375818-406511"'
+    - path: soc_5-15cm_mean/tileSG-016-044/tileSG-016-044_2-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-016-044/tileSG-016-044_2-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: c0fbd3e98a301085d432dc03e963d99dd0a019ce91d4086152624cec2d6c7eea
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10777579419-1586380471-406513"'
+    - path: soc_5-15cm_mean/tileSG-016-044/tileSG-016-044_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-016-044/tileSG-016-044_3-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 68dfb55473d96e7f408cb55f400c996b8a5500ea51af486d57a75c857bdffd66
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781539884-1586386082-406513"'
+    - path: soc_5-15cm_mean/tileSG-016-044/tileSG-016-044_3-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-016-044/tileSG-016-044_3-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 75cfba0612a536568719dfe8940a407703854d9366da0b7ef614b087157d1942
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10780969054-1586383284-406513"'
+    - path: soc_5-15cm_mean/tileSG-016-044/tileSG-016-044_3-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-016-044/tileSG-016-044_3-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 70784bc9e4f56d07394fbc2a093587f4c52dc4caf563cc0c33b03d7af893ae4d
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781103967-1586385126-406513"'
+    - path: soc_5-15cm_mean/tileSG-016-044/tileSG-016-044_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-016-044/tileSG-016-044_2-3.tif
+      bytes: 406511
+      checksum:
+        algorithm: sha256
+        value: fc70a8fa8e939ea45add0cfabd269803abd36f974972cd4ed31608489ba6a16f
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781103966-1586381412-406511"'
+    - path: soc_5-15cm_mean/tileSG-016-044/tileSG-016-044_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-016-044/tileSG-016-044_1-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 544393769322f1c102048876505441202339f0539b63466b8a876f5e78f1e7f1
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781378864-1586377651-406513"'
+    - path: soc_5-15cm_mean/tileSG-016-044/tileSG-016-044_2-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-016-044/tileSG-016-044_2-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: bf2f465edfa5927d0ff633b76d852e2ff35b007e0c1d869a8ae6e87ecb7e65a6
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10780913754-1586379533-406513"'
+    - path: soc_5-15cm_mean/tileSG-016-044/tileSG-016-044_1-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-016-044/tileSG-016-044_1-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 6ca6ed26b4aba1109c6deb1b52fa42e47b723a53bf4b561df892fad32c446e94
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10780723886-1586376718-406513"'
+    - path: soc_5-15cm_mean/tileSG-017-044/tileSG-017-044_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-017-044/tileSG-017-044_1-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: f66cc78498d17880b082dac5658b867a5febfbe2976336060cee245397234bc5
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781378959-1586378448-406513"'
+    - path: soc_5-15cm_mean/tileSG-017-044/tileSG-017-044_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-017-044/tileSG-017-044_2-3.tif
+      bytes: 406515
+      checksum:
+        algorithm: sha256
+        value: 425098511ac31e1d245454e8d2a285e12c6b522e7e11e7b90cc32b2749b973c7
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781598904-1586381629-406515"'
+    - path: soc_5-15cm_mean/tileSG-017-044/tileSG-017-044_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-017-044/tileSG-017-044_3-3.tif
+      bytes: 384899
+      checksum:
+        algorithm: sha256
+        value: c2b57c59c7db04164f2226c0c2ba183f33901f86c41e0cdbdf106303fd440e81
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781104010-1586385085-384899"'
+    - path: soc_5-15cm_mean/tileSG-017-044/tileSG-017-044_1-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-017-044/tileSG-017-044_1-2.tif
+      bytes: 406511
+      checksum:
+        algorithm: sha256
+        value: cf66fe6661787a80b671bc784020d1ab4f259e420bc52d8b1c76c1e422641822
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10780723922-1586377680-406511"'
+    - path: soc_5-15cm_mean/tileSG-017-044/tileSG-017-044_3-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-017-044/tileSG-017-044_3-1.tif
+      bytes: 406515
+      checksum:
+        algorithm: sha256
+        value: 5b09d91dcee1ca6fae8ea2723db6d31626904cf41fa0604df7b7b449ee1020e2
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781025472-1586383391-406515"'
+    - path: soc_5-15cm_mean/tileSG-017-044/tileSG-017-044_2-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-017-044/tileSG-017-044_2-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 8a0a3af48a76c2a13ca0719c59f3651b3e7d2d2448da6a7d30c1e564859b801f
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781657452-1586380972-406513"'
+    - path: soc_5-15cm_mean/tileSG-017-044/tileSG-017-044_1-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-017-044/tileSG-017-044_1-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 63dd977ec73f5b1812f0af32b56bb642cb3ffed6cad4baadd2388c9815badd47
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781104009-1586376858-406513"'
+    - path: soc_5-15cm_mean/tileSG-017-044/tileSG-017-044_2-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-017-044/tileSG-017-044_2-1.tif
+      bytes: 406515
+      checksum:
+        algorithm: sha256
+        value: af815a4801a0176b175587df6d3862fdd645d7a33e685641c0dcf3202527aaa3
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781598902-1586380197-406515"'
+    - path: soc_5-15cm_mean/tileSG-017-044/tileSG-017-044_3-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_5-15cm_mean/tileSG-017-044/tileSG-017-044_3-2.tif
+      bytes: 406515
+      checksum:
+        algorithm: sha256
+        value: 41d3c5f63180271e7495ada09c0ea5a12e34a553b5d53f68e6e5211a61914274
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781598905-1586384354-406515"'
+    - path: soc_15-30cm_mean/tileSG-016-043/tileSG-016-043_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-016-043/tileSG-016-043_3-3.tif
+      bytes: 406511
+      checksum:
+        algorithm: sha256
+        value: 4d4ac6db87bf1f319564a7576f0d5011a0dec3679c2669d18e2e6f2f68d83145
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781534541-1586427809-406511"'
+    - path: soc_15-30cm_mean/tileSG-016-043/tileSG-016-043_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-016-043/tileSG-016-043_1-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 04dcda09359c06f1809a11a150189a3baca212f46d18fba878cac8659b73a7bb
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781369929-1586420330-406513"'
+    - path: soc_15-30cm_mean/tileSG-016-043/tileSG-016-043_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-016-043/tileSG-016-043_2-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: a697211c99b47e9cd40afec24963cc5ad88af2dd7969440536d448148a943ce7
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10780720741-1586424003-406513"'
+    - path: soc_15-30cm_mean/tileSG-017-043/tileSG-017-043_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-017-043/tileSG-017-043_2-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 7c98cb028bcc1625aeba6452c29b841c6aa8967ba35e085e8d5d1ce114f36608
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781534624-1586382752-406513"'
+    - path: soc_15-30cm_mean/tileSG-017-043/tileSG-017-043_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-017-043/tileSG-017-043_3-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: ed3e14e1e30ae8c94b4f152aba88561026da35647df8f7e2aa4f7e7547d3c53f
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781023149-1586387585-406513"'
+    - path: soc_15-30cm_mean/tileSG-017-043/tileSG-017-043_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-017-043/tileSG-017-043_1-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: c14b72c46b379be821ccfb3240adb34f2791ab0f3334c52d52906b3d364e7644
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781534623-1586378978-406513"'
+    - path: soc_15-30cm_mean/tileSG-016-044/tileSG-016-044_1-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-016-044/tileSG-016-044_1-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 0727e309685d6912c211e934bbcb0573b0700827e1177311da5f5c8fdc9b833b
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781100198-1586375819-406513"'
+    - path: soc_15-30cm_mean/tileSG-016-044/tileSG-016-044_2-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-016-044/tileSG-016-044_2-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 9d91a8a8cd4c7b931eca672814e55a509341c8dcb909a5af3b03afa64958e886
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781534553-1586380472-406513"'
+    - path: soc_15-30cm_mean/tileSG-016-044/tileSG-016-044_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-016-044/tileSG-016-044_3-3.tif
+      bytes: 406511
+      checksum:
+        algorithm: sha256
+        value: adca0952067a2ea0f9aa7e5343c5d22d13909ab726ce9f1ec1b5908fc635efdc
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781369949-1586386083-406511"'
+    - path: soc_15-30cm_mean/tileSG-016-044/tileSG-016-044_3-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-016-044/tileSG-016-044_3-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: ccb4e8aed92407fb6c5c00eebfb656fe747ec746d66663e7caf693b502190ed8
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781271197-1586383285-406513"'
+    - path: soc_15-30cm_mean/tileSG-016-044/tileSG-016-044_3-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-016-044/tileSG-016-044_3-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 8f0025f685572d5847814b5e9e8f63e7c0ab12a7037b67bdfeee41ad7bea3856
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781369948-1586385127-406513"'
+    - path: soc_15-30cm_mean/tileSG-016-044/tileSG-016-044_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-016-044/tileSG-016-044_2-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: bd65b77c23de19a798df75df9ba8dbafb84b5a65778534480e85e220e13cb624
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781655381-1586381413-406513"'
+    - path: soc_15-30cm_mean/tileSG-016-044/tileSG-016-044_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-016-044/tileSG-016-044_1-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: fa8565d6fb5437b6733d2b1522ecbe9d3b7d956d0d8c75466ba84da4ea95f8c3
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10780911045-1586377652-406513"'
+    - path: soc_15-30cm_mean/tileSG-016-044/tileSG-016-044_2-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-016-044/tileSG-016-044_2-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 6ab1fe8a914333aabb698b1be0d06ae23e8c345c2d7404863bff376994631a23
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781534552-1586379534-406513"'
+    - path: soc_15-30cm_mean/tileSG-016-044/tileSG-016-044_1-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-016-044/tileSG-016-044_1-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 067dfbe05fa8331980c7c2ead89056fc3fbad46c5f66713b24793eceff04057d
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10777578878-1586376719-406513"'
+    - path: soc_15-30cm_mean/tileSG-017-044/tileSG-017-044_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-017-044/tileSG-017-044_1-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: e661fe8885c3fb3c07501dc59e4bbdda31c26bb42635639ed4dff8420cbc8b28
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10780966358-1586378449-406513"'
+    - path: soc_15-30cm_mean/tileSG-017-044/tileSG-017-044_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-017-044/tileSG-017-044_2-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: ded8a7d6b0908e73a508839472a869b862cae74eb48d5bfe3d1a5fba141d2f16
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781370049-1586381630-406513"'
+    - path: soc_15-30cm_mean/tileSG-017-044/tileSG-017-044_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-017-044/tileSG-017-044_3-3.tif
+      bytes: 384895
+      checksum:
+        algorithm: sha256
+        value: b0fae13b8c7713f3d5fb605b18480a3c31286cdf5c1cd47d01204a96c001290f
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781534616-1586385086-384895"'
+    - path: soc_15-30cm_mean/tileSG-017-044/tileSG-017-044_1-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-017-044/tileSG-017-044_1-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 52c253249a44d19d884e53f7200b29db3492ec6f3efc321b54b979037a0c4b34
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781100231-1586377681-406513"'
+    - path: soc_15-30cm_mean/tileSG-017-044/tileSG-017-044_3-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-017-044/tileSG-017-044_3-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 597a351c06a45977add557c73f9a855c85383446ad0e400bf1d63c159559ab03
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781595279-1586383392-406513"'
+    - path: soc_15-30cm_mean/tileSG-017-044/tileSG-017-044_2-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-017-044/tileSG-017-044_2-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 08655a75ee8be7556ed75bdd050e6dc5b8c265ce20c95f7c2667879edf53dd4c
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10780966359-1586380973-406513"'
+    - path: soc_15-30cm_mean/tileSG-017-044/tileSG-017-044_1-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-017-044/tileSG-017-044_1-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 3971375d9d33add54e3acbde195597d70885ac6ce6173e368a21c19a53204219
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10780911074-1586376858-406513"'
+    - path: soc_15-30cm_mean/tileSG-017-044/tileSG-017-044_2-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-017-044/tileSG-017-044_2-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: c09d7ccc0a267bbd8ffc6f1b3f62ee09c3db9ee885b3b10f4f3536ac32a2285d
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781534614-1586380198-406513"'
+    - path: soc_15-30cm_mean/tileSG-017-044/tileSG-017-044_3-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/soc/soc_15-30cm_mean/tileSG-017-044/tileSG-017-044_3-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 2e430a84436c787e7e210436ca41ab322ec23539ca066c7276576573f6a9baaa
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10781595280-1586384355-406513"'
+    - path: clay_0-5cm_mean/tileSG-016-043/tileSG-016-043_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-016-043/tileSG-016-043_3-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: f0893c0ec02b221c4701e51bca6f952dcd4e811ba51e78833b0bb97a84f133f9
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775644941-1586638021-406513"'
+    - path: clay_0-5cm_mean/tileSG-016-043/tileSG-016-043_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-016-043/tileSG-016-043_1-3.tif
+      bytes: 406511
+      checksum:
+        algorithm: sha256
+        value: 901e84ffe67e4b47693aac0c5b5893c01841f56c54671c562013ac0ce8948136
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775644940-1586625445-406511"'
+    - path: clay_0-5cm_mean/tileSG-016-043/tileSG-016-043_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-016-043/tileSG-016-043_2-3.tif
+      bytes: 406511
+      checksum:
+        algorithm: sha256
+        value: bd746f94eef146124f5c932236c39193f136ee9f944664d30a9fefbb528be9fc
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775763209-1586632129-406511"'
+    - path: clay_0-5cm_mean/tileSG-017-043/tileSG-017-043_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-017-043/tileSG-017-043_2-3.tif
+      bytes: 406511
+      checksum:
+        algorithm: sha256
+        value: ee5f4e8e29d97465fd8626a254dd9322a3368aa8590d42076dc08cd645bafa4b
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775645080-1586633500-406511"'
+    - path: clay_0-5cm_mean/tileSG-017-043/tileSG-017-043_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-017-043/tileSG-017-043_3-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: caba42b6df7dfe5fdf262cea00f680ce2ffd2f292c4a6979e63d53942c98d12f
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775574937-1586639170-406513"'
+    - path: clay_0-5cm_mean/tileSG-017-043/tileSG-017-043_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-017-043/tileSG-017-043_1-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: df97075ce54623a1ec9d944d2fd8d9a6c66189db6cc7687513a2b2c1b05f2fb3
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775551827-1586627613-406513"'
+    - path: clay_0-5cm_mean/tileSG-016-044/tileSG-016-044_1-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-016-044/tileSG-016-044_1-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 5c5ca4427a7910200c93e0e8a1adbb58e521c33205a95f833b08122310711405
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775644917-1586622604-406513"'
+    - path: clay_0-5cm_mean/tileSG-016-044/tileSG-016-044_2-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-016-044/tileSG-016-044_2-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 48956f70443f76874e6f19447f40bf36fbf7529fba0f2c9abf2aef68a5f5d133
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10774435798-1586630571-406513"'
+    - path: clay_0-5cm_mean/tileSG-016-044/tileSG-016-044_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-016-044/tileSG-016-044_3-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 63bcfbf51ab33eca48f4e4d2be75f521d5f72fd21ec429df4a2f8547e49252e6
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775574825-1586638127-406513"'
+    - path: clay_0-5cm_mean/tileSG-016-044/tileSG-016-044_3-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-016-044/tileSG-016-044_3-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 6cd45c62d661690b3261771017094b1291cb19ff6d92d4ee86fa1bcead75d017
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775391783-1586635395-406513"'
+    - path: clay_0-5cm_mean/tileSG-016-044/tileSG-016-044_3-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-016-044/tileSG-016-044_3-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 124bf8736c808398f20dbefba73257259b4936f929ec0399493be1faeba2d0fe
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775391784-1586636753-406513"'
+    - path: clay_0-5cm_mean/tileSG-016-044/tileSG-016-044_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-016-044/tileSG-016-044_2-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: edb5034e11c6f6e6389f412a593efa0ce4b05b071e56cacad1a3a977c2b50697
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775353559-1586632010-406513"'
+    - path: clay_0-5cm_mean/tileSG-016-044/tileSG-016-044_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-016-044/tileSG-016-044_1-3.tif
+      bytes: 406511
+      checksum:
+        algorithm: sha256
+        value: 2bcf22bdb425b52659d89ebe81d4b37ea181e95e01c423bd33d6ba31927fc246
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775391782-1586625478-406511"'
+    - path: clay_0-5cm_mean/tileSG-016-044/tileSG-016-044_2-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-016-044/tileSG-016-044_2-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 217355e9238785243f061b6f4b0ba8194bd37f4fb2109c2b6720e27afd0d2dc8
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775644918-1586628886-406513"'
+    - path: clay_0-5cm_mean/tileSG-016-044/tileSG-016-044_1-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-016-044/tileSG-016-044_1-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 9a13a3f5682a8392da6c1830053023819f93e306891605e4769859e5f1ac1f42
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775551562-1586623980-406513"'
+    - path: clay_0-5cm_mean/tileSG-017-044/tileSG-017-044_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-017-044/tileSG-017-044_1-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 48cd1544951597a5d7e6ad2e5f9a6a4dc61de98958314734b34855769e376908
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775706687-1586699006-406513"'
+    - path: clay_0-5cm_mean/tileSG-017-044/tileSG-017-044_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-017-044/tileSG-017-044_2-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 4a45f259de06c733c493aadc90628af63fc093950a8cef624d72887d8f58c732
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10774633569-1586704199-406513"'
+    - path: clay_0-5cm_mean/tileSG-017-044/tileSG-017-044_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-017-044/tileSG-017-044_3-3.tif
+      bytes: 384897
+      checksum:
+        algorithm: sha256
+        value: 271f2c08612e4fa5d1cd25540f82798852e36f9f6fd5538da257afa1e32bacca
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10774903434-1586709397-384897"'
+    - path: clay_0-5cm_mean/tileSG-017-044/tileSG-017-044_1-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-017-044/tileSG-017-044_1-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 2e82ccf26041ca4ff95af2d724ad3d5fdec24300ec2c4c00b0aa8d1d86cec417
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775551785-1586697799-406513"'
+    - path: clay_0-5cm_mean/tileSG-017-044/tileSG-017-044_3-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-017-044/tileSG-017-044_3-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: e8b26e71a0544754b3bafe9bf9457b7afcd2508eb450a6c00fc9d55475b12f09
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775645058-1586706956-406513"'
+    - path: clay_0-5cm_mean/tileSG-017-044/tileSG-017-044_2-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-017-044/tileSG-017-044_2-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 7e21c697e25dfe4c418a1013d095c29c074b1b79e8cbe760b062507bea07b03d
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10774903431-1586703073-406513"'
+    - path: clay_0-5cm_mean/tileSG-017-044/tileSG-017-044_1-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-017-044/tileSG-017-044_1-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 34465da32af9328a3ffe88798549062739b4cf8cb2be58d35543f25bceb830ba
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775763235-1586696597-406513"'
+    - path: clay_0-5cm_mean/tileSG-017-044/tileSG-017-044_2-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-017-044/tileSG-017-044_2-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: a7f1d8f7dba33311da258d24c8d009355ff4fa831e211b8f758629a7a07f20f3
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775353723-1586701718-406513"'
+    - path: clay_0-5cm_mean/tileSG-017-044/tileSG-017-044_3-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-017-044/tileSG-017-044_3-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: b6546a09110377be17ab61116d5d41d7179b47128129d023a04bbcf26a6112ec
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775551787-1586708300-406513"'
+    - path: clay_5-15cm_mean/tileSG-016-043/tileSG-016-043_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-016-043/tileSG-016-043_3-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: dc0150c42fbd10cc72b69831723d41b6c246c99fcdd17671abd5642acfde84f0
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775987060-1586638066-406513"'
+    - path: clay_5-15cm_mean/tileSG-016-043/tileSG-016-043_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-016-043/tileSG-016-043_1-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 72e6197e5a996458e271df767a6afb4ac81895736d0c847059935cd092228894
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776439501-1586625491-406513"'
+    - path: clay_5-15cm_mean/tileSG-016-043/tileSG-016-043_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-016-043/tileSG-016-043_2-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 069c3c78d9ac0400cc3fbcfb075ca4d0e454180845f626cf6bd617c82b5238b7
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776209114-1586632190-406513"'
+    - path: clay_5-15cm_mean/tileSG-017-043/tileSG-017-043_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-017-043/tileSG-017-043_2-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: d444fb152927e48570428d8a8c0be1e45ec3d250ff768a3adbfb42f4e173489a
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775461745-1586633544-406513"'
+    - path: clay_5-15cm_mean/tileSG-017-043/tileSG-017-043_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-017-043/tileSG-017-043_3-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 429315d2eaf23e83fe150e4ef8f14de16c02cc59ed9fdc3aa04bbbadfaede329
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776439785-1586639214-406513"'
+    - path: clay_5-15cm_mean/tileSG-017-043/tileSG-017-043_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-017-043/tileSG-017-043_1-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 9c5c9532ddd3036de6afc04e2fa9b8cc340ee6ecb5d8aac07bf568a61d9c594b
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775621340-1586627667-406513"'
+    - path: clay_5-15cm_mean/tileSG-016-044/tileSG-016-044_1-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-016-044/tileSG-016-044_1-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 0d96297112a642646afee306f14c8f1eb5d746b492d8eb239df16c78eb318aa9
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776359912-1586622656-406513"'
+    - path: clay_5-15cm_mean/tileSG-016-044/tileSG-016-044_2-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-016-044/tileSG-016-044_2-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 5a883f687ef4bedcebdf08e3b6a24ec4fb12911845da8a95f95413bfa182aa6f
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776359913-1586630629-406513"'
+    - path: clay_5-15cm_mean/tileSG-016-044/tileSG-016-044_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-016-044/tileSG-016-044_3-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: daade7d8013f09a09c2649bd06ca16f238affc5fbe666920ea0fe0a0fe6a3652
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776439538-1586638179-406513"'
+    - path: clay_5-15cm_mean/tileSG-016-044/tileSG-016-044_3-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-016-044/tileSG-016-044_3-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 7f6d6ce4a1c6f10a4bc4beccd50e39d16576ed81bb68ef056aaf97551f10a6eb
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775784245-1586635462-406513"'
+    - path: clay_5-15cm_mean/tileSG-016-044/tileSG-016-044_3-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-016-044/tileSG-016-044_3-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: e9c0b20a0f2a39b292c019a98293f066685b1f6e61b0571586bda6b49315beb0
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776359915-1586636807-406513"'
+    - path: clay_5-15cm_mean/tileSG-016-044/tileSG-016-044_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-016-044/tileSG-016-044_2-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: b8af0d068bbffd688a01a2897beeb56d3ec6d302b6bfcec046d2d233620a5ed5
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776359914-1586632056-406513"'
+    - path: clay_5-15cm_mean/tileSG-016-044/tileSG-016-044_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-016-044/tileSG-016-044_1-3.tif
+      bytes: 406511
+      checksum:
+        algorithm: sha256
+        value: 28287e3a728566848aab7bcb8dd7e99297d34bdbab948c72c9b03706f1d97ef4
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775679525-1586625602-406511"'
+    - path: clay_5-15cm_mean/tileSG-016-044/tileSG-016-044_2-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-016-044/tileSG-016-044_2-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: c1fdc9031f6941945c910e227440f40590a688aa9f41648e9657b27d46d19bc3
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775784244-1586629040-406513"'
+    - path: clay_5-15cm_mean/tileSG-016-044/tileSG-016-044_1-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-016-044/tileSG-016-044_1-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 0f491dc3989f69c5f3e8c7b17e8c7536f44fda97617dae66f63c5010d918b862
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775621238-1586624123-406513"'
+    - path: clay_5-15cm_mean/tileSG-017-044/tileSG-017-044_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-017-044/tileSG-017-044_1-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 9059fbad503561f85ae96b476f06ba5f1e5a06df3f075981f0871156b16fd83c
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776359952-1586699042-406513"'
+    - path: clay_5-15cm_mean/tileSG-017-044/tileSG-017-044_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-017-044/tileSG-017-044_2-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: a79db9ebc372f341ad4690f58a6aa8d967b0fb30ae167ac0191c9150005da739
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776239284-1586704231-406513"'
+    - path: clay_5-15cm_mean/tileSG-017-044/tileSG-017-044_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-017-044/tileSG-017-044_3-3.tif
+      bytes: 384897
+      checksum:
+        algorithm: sha256
+        value: 757c0ad113f4a90f9f6e5aaa8fe0c556a65590365151346557545be939847586
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776484370-1586709431-384897"'
+    - path: clay_5-15cm_mean/tileSG-017-044/tileSG-017-044_1-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-017-044/tileSG-017-044_1-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 891238e354859a5b798c19584269abb19965aeb8cbed684840e3403aece8fac4
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775748515-1586697845-406513"'
+    - path: clay_5-15cm_mean/tileSG-017-044/tileSG-017-044_3-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-017-044/tileSG-017-044_3-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: c58b623520a86d1f9117a59124fca6539a44ac6d3437c76cb786be47197515b3
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776209255-1586706999-406513"'
+    - path: clay_5-15cm_mean/tileSG-017-044/tileSG-017-044_2-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-017-044/tileSG-017-044_2-2.tif
+      bytes: 406511
+      checksum:
+        algorithm: sha256
+        value: 7dce408f2025df485260d5b7558d2557ef7976772f81156bea9c9bd66092d7f5
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775621315-1586703112-406511"'
+    - path: clay_5-15cm_mean/tileSG-017-044/tileSG-017-044_1-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-017-044/tileSG-017-044_1-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: a9778c2632eaee55874ee8ded306835e13c849816b4afe95b227ddf6126ffa41
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776209254-1586696639-406513"'
+    - path: clay_5-15cm_mean/tileSG-017-044/tileSG-017-044_2-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-017-044/tileSG-017-044_2-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 629fd1a63e87741aaed488872832dc0f6505373ffa8a5252144ceb9b64667c2a
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776439720-1586701764-406513"'
+    - path: clay_5-15cm_mean/tileSG-017-044/tileSG-017-044_3-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_5-15cm_mean/tileSG-017-044/tileSG-017-044_3-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: ff5b6835df02a5be3a1143dd650e0010180fbb6e2d3e7e9e647a82d1bc76579d
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775461730-1586708339-406513"'
+    - path: clay_15-30cm_mean/tileSG-016-043/tileSG-016-043_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-016-043/tileSG-016-043_3-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: ec661a0efde555076bb63cdd5774f420717cb2dd1edd52633212b8fc17081b41
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775592767-1586638111-406513"'
+    - path: clay_15-30cm_mean/tileSG-016-043/tileSG-016-043_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-016-043/tileSG-016-043_1-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: cd16b87290aa2fc10062977cdfa456809f5f3e203c2581bb398184d4138de184
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776119105-1586625535-406513"'
+    - path: clay_15-30cm_mean/tileSG-016-043/tileSG-016-043_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-016-043/tileSG-016-043_2-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 0a2ded2fac15576f99e2483eda41cb37542ba6932dbb6c7316d87e6bd0e4b93e
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776119108-1586632239-406513"'
+    - path: clay_15-30cm_mean/tileSG-017-043/tileSG-017-043_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-017-043/tileSG-017-043_2-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: df444bc392f5aeb8dc8628300441c39b2677fe474cc506ca82b146a4d6a1ab97
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776169386-1586633585-406513"'
+    - path: clay_15-30cm_mean/tileSG-017-043/tileSG-017-043_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-017-043/tileSG-017-043_3-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: c8a08e41b117e01ecefc753aed13f0298901b321f3521d345b93489a8db9feac
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775592909-1586639258-406513"'
+    - path: clay_15-30cm_mean/tileSG-017-043/tileSG-017-043_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-017-043/tileSG-017-043_1-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 6f186a1639d31618b30dd37b6a240ad9ec71c9607f3003db286edd70336aa882
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776119284-1586627718-406513"'
+    - path: clay_15-30cm_mean/tileSG-016-044/tileSG-016-044_1-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-016-044/tileSG-016-044_1-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: a8754b0bc044bb0e981b37bff4f1a41014ab21858f1595c0d175162bc0bb294b
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776119094-1586622708-406513"'
+    - path: clay_15-30cm_mean/tileSG-016-044/tileSG-016-044_2-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-016-044/tileSG-016-044_2-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: f7d14614986fc12200ece54e50512fb432e7d31d45988d8e5a477c6e34c93f61
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776169259-1586630682-406513"'
+    - path: clay_15-30cm_mean/tileSG-016-044/tileSG-016-044_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-016-044/tileSG-016-044_3-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 0ff5d8b0df1e4cf6ab8fde8b17e2ff11a5e837efca35bc79412ca6c6d98c54a5
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10773167500-1586638231-406513"'
+    - path: clay_15-30cm_mean/tileSG-016-044/tileSG-016-044_3-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-016-044/tileSG-016-044_3-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 865fd029cf7c16abbe114f8baf6bd65d772a22911a33a4400e70aff0e6dafad0
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775724422-1586635514-406513"'
+    - path: clay_15-30cm_mean/tileSG-016-044/tileSG-016-044_3-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-016-044/tileSG-016-044_3-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 45e389215482654bd021cafc6d1bd4e3fee0339fd6dad66ca2757254e08839a5
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775449141-1586636862-406513"'
+    - path: clay_15-30cm_mean/tileSG-016-044/tileSG-016-044_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-016-044/tileSG-016-044_2-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 3ce43311b85c771abcecac65a4ba52a9575698e93d0f90377be3c2e50419a455
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10771290572-1586632139-406513"'
+    - path: clay_15-30cm_mean/tileSG-016-044/tileSG-016-044_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-016-044/tileSG-016-044_1-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: b2e6748d7379d7a24c13c1081d4e66dbd386783f92b25627243e0a9dc4f249a5
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776119093-1586625679-406513"'
+    - path: clay_15-30cm_mean/tileSG-016-044/tileSG-016-044_2-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-016-044/tileSG-016-044_2-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: fd20aed4984fc831c17cdd7c04e14556829da5e1d31742b96a0c721e590beaf0
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776221886-1586629110-406513"'
+    - path: clay_15-30cm_mean/tileSG-016-044/tileSG-016-044_1-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-016-044/tileSG-016-044_1-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 1abae96d81f3f2c2df3e920492fc4ca41eb7f2a76441cbdd7c9adb6a7525cef7
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776346658-1586624194-406513"'
+    - path: clay_15-30cm_mean/tileSG-017-044/tileSG-017-044_1-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-017-044/tileSG-017-044_1-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: e85e7196847d5a2bf0d7e2321190343b85bddc37f79fa53fd64efaea7e09de83
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10773167528-1586699077-406513"'
+    - path: clay_15-30cm_mean/tileSG-017-044/tileSG-017-044_2-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-017-044/tileSG-017-044_2-3.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: d0db31311baab311a987d0dcb7a3cbf1dd561f32f3b2de841a7ff19f210c2778
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776169368-1586704262-406513"'
+    - path: clay_15-30cm_mean/tileSG-017-044/tileSG-017-044_3-3.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-017-044/tileSG-017-044_3-3.tif
+      bytes: 384897
+      checksum:
+        algorithm: sha256
+        value: ffb0db855f655de75267a82537c98a43f981f2388e604b8da71260086f9ac57a
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776119249-1586709465-384897"'
+    - path: clay_15-30cm_mean/tileSG-017-044/tileSG-017-044_1-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-017-044/tileSG-017-044_1-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 15e5e776fcc3fc8f532a304742b7bf5489c936f80d9228b9186273462a4e1e13
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776119245-1586697890-406513"'
+    - path: clay_15-30cm_mean/tileSG-017-044/tileSG-017-044_3-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-017-044/tileSG-017-044_3-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 8c4be0733cc88965ccdbc00667ff160d4bf19e26791a6db8a33f362d53886ccc
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775449187-1586707043-406513"'
+    - path: clay_15-30cm_mean/tileSG-017-044/tileSG-017-044_2-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-017-044/tileSG-017-044_2-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: 03924381f6072a0e11deb02e26c6b4b9b98b7842eb970b783c2fd5a617e82150
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776169366-1586703151-406513"'
+    - path: clay_15-30cm_mean/tileSG-017-044/tileSG-017-044_1-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-017-044/tileSG-017-044_1-1.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: cb5be2cbe413d0ce820012f1484ba3dc80e9283b9c070e26f22f4bb8b9b2b06f
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776169365-1586696682-406513"'
+    - path: clay_15-30cm_mean/tileSG-017-044/tileSG-017-044_2-1.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-017-044/tileSG-017-044_2-1.tif
+      bytes: 406511
+      checksum:
+        algorithm: sha256
+        value: effc00f8d62944189d26b10283a2266b66217069391e95bee51e096e35a2bb23
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10775592880-1586701810-406511"'
+    - path: clay_15-30cm_mean/tileSG-017-044/tileSG-017-044_3-2.tif
+      url: https://files.isric.org/soilgrids/latest/data/clay/clay_15-30cm_mean/tileSG-017-044/tileSG-017-044_3-2.tif
+      bytes: 406513
+      checksum:
+        algorithm: sha256
+        value: d28ee717d8751ce3f4fb51af1a56ceeb7d3adc37fbb017b60a8293dbaa0cc203
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10776119251-1586708379-406513"'
+  isric-bedrock:
+    state: deferred
+    version: SoilGrids250m 2017-03
+    roles:
+    - soil-depth-to-bedrock
+    source_url: https://data.isric.org/srv/api/records/f36117ea-9be5-4afd-bb7d-7a3e77bf392a
+    license: ODbL 1.0
+    license_url: https://opendatacommons.org/licenses/odbl/1-0/
+    checked: '2026-12-09'
+    notes: Optional reference outside the current scoring weights. The historical global file is 8.48 GB and the
+      origin provides a conditional request validator. Pin a Ghana extract plus documented source byte identity
+      before using it.
+    files:
+    - path: BDTICM_M_250m_ll.tif
+      url: https://files.isric.org/soilgrids/former/2017-03-10/data/BDTICM_M_250m_ll.tif
+      bytes: 8480439859
+      checksum: null
+      format: GeoTIFF
+      http_status: 200
+      etag: '"10771069791-1492505508-8480439859"'
+  chirps:
+    state: selected
+    version: CHIRPS 3.0 final annual totals, 1991–2020 inclusive
+    roles:
+    - mean-annual-rainfall
+    source_url: https://doi.org/10.15780/G2JQ0P
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    checked: '2026-12-09'
+    notes: Calculate the 30-year mean of annual totals in mm/year. The 0.05-degree grid has much coarser spatial
+      support than the 30 m overlay. Keep native source resolution and report the years in model provenance.
+    files:
+    - path: chirps-v3.0.1991.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.1991.tif
+      bytes: 5942520
+      checksum:
+        algorithm: sha256
+        value: 8cecd58a7874f364a18dfdb06fb6147fa17dd77d4c9e8698d5f78daa686d50ae
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.1992.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.1992.tif
+      bytes: 5940206
+      checksum:
+        algorithm: sha256
+        value: 5da9b1234348d1c3b9907102c765354712bc9a129f6596e24c5e264f710d9485
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.1993.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.1993.tif
+      bytes: 5949084
+      checksum:
+        algorithm: sha256
+        value: ab53cef17b9f0a1c82b46c0a215cbb4b030fc404bb346a9bd0222d1660fb2e0e
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.1994.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.1994.tif
+      bytes: 5937236
+      checksum:
+        algorithm: sha256
+        value: eb354d29084c1cb8b193c987b0892007604dc37bd91d195203172366e548c413
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.1995.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.1995.tif
+      bytes: 5944982
+      checksum:
+        algorithm: sha256
+        value: 6249771e6c6ecf874452d4615d30e5be968f0a7958792347d6d29c202623da16
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.1996.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.1996.tif
+      bytes: 5961552
+      checksum:
+        algorithm: sha256
+        value: 477ec10cd8324c5b2c3bb52159d71a7a5b5f564566a0a3e20e1ee6186ac0e8e6
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.1997.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.1997.tif
+      bytes: 5922016
+      checksum:
+        algorithm: sha256
+        value: 9be997436b96a7052ccea127407fc8e0e3e516bb3e50a235037e2d5dd0f9df7d
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.1998.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.1998.tif
+      bytes: 5928280
+      checksum:
+        algorithm: sha256
+        value: 40b8472626338efd4de2821c25f7f0e9affa20aa762312936ec7506551bc6a0d
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.1999.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.1999.tif
+      bytes: 5930944
+      checksum:
+        algorithm: sha256
+        value: 4ecdd3befe8eae5cc00403e39ac60193ef83a1968d65aea4b103185db27ac57a
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.2000.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.2000.tif
+      bytes: 5949778
+      checksum:
+        algorithm: sha256
+        value: b95d553aadd04b4fb1750d12d417f910a57d2091671da56eac4566f35a300f9d
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.2001.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.2001.tif
+      bytes: 5938754
+      checksum:
+        algorithm: sha256
+        value: 46dacc6408cb92e20f6e84b2faaaab0c9d4aa6f582ec0e5358de321ad846909a
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.2002.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.2002.tif
+      bytes: 5929098
+      checksum:
+        algorithm: sha256
+        value: c7f29b693fd50f53dd90cd8f14963528ac0467f3278677b843f6a5575e930c8b
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.2003.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.2003.tif
+      bytes: 5925590
+      checksum:
+        algorithm: sha256
+        value: a44863e839cfa3e8961c813b9a1e18de9fc90b108ad8d92f0649366062ba90cd
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.2004.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.2004.tif
+      bytes: 5911426
+      checksum:
+        algorithm: sha256
+        value: 8ee0879180c912506defb70bfb06d724c2a1e28e0d69f607fe47b22cc292512d
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.2005.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.2005.tif
+      bytes: 5925028
+      checksum:
+        algorithm: sha256
+        value: 65f39769f39b693ebaf98ea38be2052b4c07119c56709b4687b1dc2599385f23
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.2006.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.2006.tif
+      bytes: 5890110
+      checksum:
+        algorithm: sha256
+        value: 33fa92e412074d122aee322e7c84022e0129f61d3fb8a099520274e33e2ec4fe
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.2007.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.2007.tif
+      bytes: 5917106
+      checksum:
+        algorithm: sha256
+        value: af3a401146a2a5a3abb7a49bcc1c5be79a791111f8ee18c4620fc5e63b0d1f39
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.2008.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.2008.tif
+      bytes: 5916474
+      checksum:
+        algorithm: sha256
+        value: f0572213e8e2bcf340519b30bd9bf2d0e575a67f5051f6cb12dcc5a3b7e5fe47
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.2009.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.2009.tif
+      bytes: 5905278
+      checksum:
+        algorithm: sha256
+        value: 9072c63f07e5a153777d55ddfc325fc59150199e219189b26b572f7f96a52e84
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.2010.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.2010.tif
+      bytes: 5908198
+      checksum:
+        algorithm: sha256
+        value: 14e6cc7cdb30fdf7c3300f1263a151a4d3d4784ef82b487aa6b0a75170c7f0fd
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.2011.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.2011.tif
+      bytes: 5918530
+      checksum:
+        algorithm: sha256
+        value: 753e0caf7282657d54e8e96eb4ebb7002cac65083ed19d273e7265ad99a47f70
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.2012.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.2012.tif
+      bytes: 5908752
+      checksum:
+        algorithm: sha256
+        value: bd8e96da4a87cb5f566fb55f4389edb0007aebf28e3944102f3e4ef97912e423
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.2013.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.2013.tif
+      bytes: 5923758
+      checksum:
+        algorithm: sha256
+        value: 1856835fc46ef82d2b4f6758507a24462a56d5eac0814225de031d04cf8e315a
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.2014.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.2014.tif
+      bytes: 5917818
+      checksum:
+        algorithm: sha256
+        value: 5dbec73a8531b4a3b82ace19774cb11b5df78ba34fe38530246fbb69bbb91e3d
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.2015.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.2015.tif
+      bytes: 5927298
+      checksum:
+        algorithm: sha256
+        value: c61da2d62ca6b07122fff98e0d673bfa634144454b7c810a73d23c9c6dafe6cf
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.2016.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.2016.tif
+      bytes: 5914816
+      checksum:
+        algorithm: sha256
+        value: 643714353c37cb9929f3480c8f2b714541e68478546cdb7e62e511a676b6fefe
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.2017.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.2017.tif
+      bytes: 5908222
+      checksum:
+        algorithm: sha256
+        value: 9a00af6b3d1ec3b28cebb10f502e8ec61a80781ea6b49eff71075b02530fb543
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.2018.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.2018.tif
+      bytes: 5908932
+      checksum:
+        algorithm: sha256
+        value: 9f3892c86641641347c6f8f92949281813d5c446580e64083cec22bc42ec1513
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.2019.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.2019.tif
+      bytes: 5912836
+      checksum:
+        algorithm: sha256
+        value: f037213aef5b9b3cddecaaa92c187c15c697f616c02845562291069a69ae0d28
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+    - path: chirps-v3.0.2020.tif
+      url: https://data.chc.ucsb.edu/products/CHIRPS/v3.0/annual/africa/tifs/chirps-v3.0.2020.tif
+      bytes: 5921298
+      checksum:
+        algorithm: sha256
+        value: 4a6aec2154f521d999adab248383dd511fbe288801e5ff7bdb80df9cf437562c
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+  jrc-surface-water:
+    state: selected
+    version: Global Surface Water v1.5, 2024 download
+    roles:
+    - permanent-water
+    - seasonal-water
+    - flood-exposure-proxy
+    source_url: https://global-surface-water.appspot.com/download
+    license: Copernicus open data terms
+    license_url: https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj/eng#art_7
+    checked: '2026-12-09'
+    notes: Use standalone Landsat-derived Copernicus GeoTIFFs offline. Occurrence summarizes 1984–2024. A5 must
+      document the exact temporal window and nodata codes for seasonality. Do not serve Google Earth Engine or JRC
+      WMS tiles as part of the app.
+    files:
+    - path: seasonality_10W_10N_v1_5_2024.tif
+      url: https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/download2024/Aggregated/VER1-5/seasonality/seasonality_10W_10N_v1_5_2024.tif
+      bytes: 3151310
+      checksum:
+        algorithm: sha256
+        value: 211c9940b628c9a46794d71d3a84e624c0cfc5a6e752fa43327497d306deea94
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: e771f6a99bb2a2fcd20e120a1aecc55f
+    - path: seasonality_0E_10N_v1_5_2024.tif
+      url: https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/download2024/Aggregated/VER1-5/seasonality/seasonality_0E_10N_v1_5_2024.tif
+      bytes: 7956056
+      checksum:
+        algorithm: sha256
+        value: 0abc77307f4ea32d70ab5c9904612ecb84a17a923408aad74db2b6e44477b05a
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: 51b250a5da508ef3f715bd15c85061d4
+    - path: seasonality_10W_20N_v1_5_2024.tif
+      url: https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/download2024/Aggregated/VER1-5/seasonality/seasonality_10W_20N_v1_5_2024.tif
+      bytes: 11940154
+      checksum:
+        algorithm: sha256
+        value: e956d5fbdf8e67acf182ec6b45f4d7df9dc12a89251b7849fd13534da551ca89
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: b8e4ad1ff8eb0b643f8ec4529cac1cb1-1
+    - path: seasonality_0E_20N_v1_5_2024.tif
+      url: https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/download2024/Aggregated/VER1-5/seasonality/seasonality_0E_20N_v1_5_2024.tif
+      bytes: 4566777
+      checksum:
+        algorithm: sha256
+        value: 4032806c6f6f340de8af7407a39110deedec82e4bd4d490b9177a4d711252fbd
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: 6a6cbb20a7fc7d1f59d9d4a424399d74
+    - path: occurrence_10W_10N_v1_5_2024.tif
+      url: https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/download2024/Aggregated/VER1-5/occurrence/occurrence_10W_10N_v1_5_2024.tif
+      bytes: 22704014
+      checksum:
+        algorithm: sha256
+        value: 7bb365215aeb2f3fa71383463ef1d620ecaea90361b80fc8240774770b9d102d
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: 5deb80f26ee48be57a54d8d8c4d7f056-2
+    - path: occurrence_0E_10N_v1_5_2024.tif
+      url: https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/download2024/Aggregated/VER1-5/occurrence/occurrence_0E_10N_v1_5_2024.tif
+      bytes: 46388601
+      checksum:
+        algorithm: sha256
+        value: 7079d7e89d8f175c78f9ebfec476dc13a0addf24368d4c728819fc84cd3e923e
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: d9016248e5c15cd8d06733ad9ef9a923-1
+    - path: occurrence_10W_20N_v1_5_2024.tif
+      url: https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/download2024/Aggregated/VER1-5/occurrence/occurrence_10W_20N_v1_5_2024.tif
+      bytes: 24898219
+      checksum:
+        algorithm: sha256
+        value: 56d4e0d6c9bdf97a5f6fb9fcab49c61873b1ffaf125b98d344859893d5858fe6
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: 9cbe483c7cf7fdcd90002ef7f39648fd-2
+    - path: occurrence_0E_20N_v1_5_2024.tif
+      url: https://s3.waw4-1.cloudferro.com/swift/v1/global-surface-water/download2024/Aggregated/VER1-5/occurrence/occurrence_0E_20N_v1_5_2024.tif
+      bytes: 11982702
+      checksum:
+        algorithm: sha256
+        value: 33cc75a8a4309ad2311cc0359956b09e3b02ea6acc3e6737458d0b5425b80099
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: GeoTIFF
+      http_status: 200
+      etag: c50aca6066cf94e6fcf46d79ab2666fe-1
+  usgs-mrds:
+    state: selected
+    version: USGS MRDS mrds-csv.zip snapshot; systematic updates ended in 2011
+    roles:
+    - mineral-occurrences
+    source_url: https://mrdata.usgs.gov/mrds/
+    license: U.S. public domain
+    license_url: https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
+    checked: '2026-12-09'
+    notes: Filter to Ghana and verify the source detail URL for each accepted record. Use reported evidence for
+      accuracy and default to occurrence where an operating status is unsupported.
+    files:
+    - path: mrds-csv.zip
+      url: https://mrdata.usgs.gov/mrds/mrds-csv.zip
+      bytes: 25791223
+      checksum:
+        algorithm: sha256
+        value: 31be4baaa86b082787bc74989146183db21badf7157db39b3f0a6fe0b38a5477
+        provenance: computed from the provider response body
+      retrieved: '2026-12-09'
+      format: CSV ZIP
+      http_status: 200
+      etag: '"1898af7-5e6eefd78cbfe"'
+  usgs-africa-minerals:
+    state: selected
+    version: USGS 10.5066/P97EQWXP, 2021 release
+    roles:
+    - mineral-occurrences
+    source_url: https://doi.org/10.5066/P97EQWXP
+    license: CC0 1.0
+    license_url: https://creativecommons.org/publicdomain/zero/1.0/
+    checked: '2026-12-09'
+    notes: Consume the relevant mineral deposits and exploration records. The archive also contains unrelated layers
+      and source-specific rights notes. Review layer-level usage constraints and preserve references.
+    files:
+    - path: Africa_GIS.gdb.zip
+      url: https://www.sciencebase.gov/catalog/file/get/607611a9d34e018b3201cbbf?f=__disk__30%2F8a%2Fb1%2F308ab140de2e0a1384172068209374d19ae4a65a
+      bytes: 138139197
+      checksum:
+        algorithm: md5
+        value: 3f1f90f5405b8e265f3e67154fd53f30
+        provenance: USGS ScienceBase file metadata
+      format: FileGDB ZIP
+held_sources:
+  protected-planet-wdpa:
+    state: permission_required
+    url: https://www.protectedplanet.net/en/legal
+    fallback: OSM Ghana, candidate protected-area polygons under ODbL; owner approval required before changing mask.
+  gadm:
+    state: excluded
+    url: https://gadm.org/license.html
+    fallback: Open geoBoundaries and HDX COD-AB extracts.
+  geoboundaries-adm1:
+    state: excluded
+    url: https://www.geoboundaries.org/api/current/gbOpen/GHA/ADM1/
+    fallback: The source and license fields disagree. The pinned HDX COD-AB archive contains 16 regions under CC
+      BY 3.0 IGO.
+  ghana-forest-reserves:
+    state: permission_required
+    url: https://data.gov.gh/dataset/shapefiles-forest-and-game-reserves-ghana-2010
+    fallback: The catalogue lists no source-specific redistribution terms. Keep this data out until confirmed.
+  ggsa:
+    state: permission_required
+    url: https://ggsa.gov.gh/ggsa-operationalises-act-928-with-seven-new-legislative-instruments/
+    fallback: Use eligible USGS records for onshore mineral occurrences.
+  ghana-petroleum-commission:
+    state: permission_required
+    url: https://petrocom.gov.gh/wp-content/uploads/2025/08/Final-Quarter-Two-Newsletter-GH-Upstream-News-1.pdf
+    fallback: Open contract annex data via ResourceContracts, matched against independently sourced GEM field coordinates
+      with verifiable provenance. Validate coordinates inside the applicable licensed block before use.
+  gem-oil-gas:
+    state: candidate
+    url: https://globalenergymonitor.org/projects/global-oil-gas-extraction-tracker
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    version: GOGET March 2026
+    requirements: Pin the official release file and check individual Ghana coordinate origins for excluded Google
+      Maps/Earth data. A field outline is not a licensed block boundary.
+  resourcecontracts-ghana:
+    state: candidate
+    url: https://www.resourcecontracts.org/faqs?lang=en
+    license: CC BY-SA 4.0
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+    requirements: Pin the applicable exhibits and current amendments by contract ID. Verify coordinates and datum
+      independently. Selected annex data are for offline containment checks.

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "copernicus-dem": {
+      "name": "Copernicus DEM GLO-30",
+      "credit": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+      "url": "https://registry.opendata.aws/copernicus-dem/",
+      "license": "Copernicus DEM GLO-30 public license",
+      "license_url": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "notice": "The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30."
+    },
+    "ghana-adm0": {
+      "name": "Ghana national boundary",
+      "credit": "geoBoundaries (Runfola et al.), based on Stanford Digital Repository, 2007 national boundary.",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GHA/ADM0/",
+      "license": "Public domain",
+      "license_url": "https://purl.stanford.edu/rh271yg5585"
+    },
+    "ghana-adm1": {
+      "name": "Ghana regional boundaries",
+      "credit": "UN OCHA and the Humanitarian Data Exchange, Ghana Common Operational Dataset for Administrative Boundaries, 2026.",
+      "url": "https://data.humdata.org/dataset/cod-ab-gha",
+      "license": "CC BY 3.0 IGO",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/igo/"
+    },
+    "ghana-adm2": {
+      "name": "Ghana district boundaries",
+      "credit": "geoBoundaries (Runfola et al.), based on USAID Ghana HPNO and Ghana Statistical Service, 2019 districts.",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GHA/ADM2/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "osm-ghana": {
+      "name": "OpenStreetMap Ghana",
+      "credit": "© OpenStreetMap contributors, Ghana extract provided by Geofabrik.",
+      "url": "https://www.openstreetmap.org/copyright",
+      "license": "ODbL 1.0",
+      "license_url": "https://opendatacommons.org/licenses/odbl/1-0/"
+    },
+    "esa-worldcover": {
+      "name": "ESA WorldCover 2021",
+      "credit": "© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+      "url": "https://doi.org/10.5281/zenodo.7254221",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "isric-soilgrids": {
+      "name": "SoilGrids 2.0",
+      "credit": "ISRIC – World Soil Information, SoilGrids 2.0 (Poggio et al., 2021).",
+      "url": "https://doi.org/10.5194/soil-7-217-2021",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "isric-bedrock": {
+      "name": "SoilGrids depth to bedrock",
+      "credit": "ISRIC – World Soil Information, SoilGrids250m 2017-03 (Hengl et al., 2017).",
+      "url": "https://data.isric.org/srv/api/records/f36117ea-9be5-4afd-bb7d-7a3e77bf392a",
+      "license": "ODbL 1.0",
+      "license_url": "https://opendatacommons.org/licenses/odbl/1-0/"
+    },
+    "chirps": {
+      "name": "CHIRPS v3 rainfall",
+      "credit": "Climate Hazards Center, University of California, Santa Barbara, CHIRPS v3 (Funk et al., 2026).",
+      "url": "https://doi.org/10.15780/G2JQ0P",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "jrc-surface-water": {
+      "name": "JRC Global Surface Water",
+      "credit": "Source: EC JRC/Google. Global Surface Water v1.5, Landsat observations. Pekel et al. (2016).",
+      "url": "https://global-surface-water.appspot.com/download",
+      "license": "Copernicus open data terms",
+      "license_url": "https://eur-lex.europa.eu/eli/reg_del/2013/1159/oj/eng#art_7"
+    },
+    "usgs-mrds": {
+      "name": "USGS Mineral Resources Data System",
+      "credit": "U.S. Geological Survey, Mineral Resources Data System, historical inventory.",
+      "url": "https://mrdata.usgs.gov/mrds/",
+      "license": "U.S. public domain",
+      "license_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+    },
+    "usgs-africa-minerals": {
+      "name": "USGS Africa minerals",
+      "credit": "U.S. Geological Survey, Compilation of Geospatial Data (GIS) for the Mineral Industries and Related Infrastructure of Africa (Padilla et al., 2021).",
+      "url": "https://doi.org/10.5066/P97EQWXP",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
+}
