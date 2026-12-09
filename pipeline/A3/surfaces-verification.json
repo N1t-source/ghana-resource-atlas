@@ -1,0 +1,149 @@
+{
+  "surfaces": {
+    "epsg": 32630,
+    "shape": [
+      24431,
+      17082
+    ],
+    "affine": [
+      30.0,
+      0.0,
+      461760.0,
+      0.0,
+      -30.0,
+      1246530.0
+    ],
+    "buffer_valid_cells": 293158808,
+    "value_ranges": [
+      [
+        -84.92127990722656,
+        995.0028076171875
+      ],
+      [
+        0.0,
+        69.03169250488281
+      ],
+      [
+        0.0,
+        359.9999694824219
+      ],
+      [
+        9.0,
+        222.0
+      ]
+    ],
+    "native_tile_edges_compared": 59,
+    "native_edge_cells_compared": 424800,
+    "horn_plane": "pass",
+    "elevation_checks": [
+      {
+        "point": "Leklata summit, owner-approved replacement for Afadja",
+        "longitude": 0.6032,
+        "latitude": 7.02698,
+        "benchmark_m": 900,
+        "utm_dem_m": 903.913,
+        "raw_dem_m": 907.628,
+        "distance_to_ghana_m": 373.9,
+        "within_25m": true
+      },
+      {
+        "point": "Accra, Kotoka airport",
+        "longitude": -0.16679,
+        "latitude": 5.60519,
+        "benchmark_m": 60,
+        "utm_dem_m": 60.471,
+        "raw_dem_m": 60.879,
+        "distance_to_ghana_m": 0.0,
+        "within_25m": true
+      },
+      {
+        "point": "Kumasi, GeoNames city center",
+        "longitude": -1.624432,
+        "latitude": 6.688477,
+        "benchmark_m": 250,
+        "utm_dem_m": 269.889,
+        "raw_dem_m": 270.577,
+        "distance_to_ghana_m": 0.0,
+        "within_25m": true
+      },
+      {
+        "point": "Tamale, GeoNames city center",
+        "longitude": -0.839296,
+        "latitude": 9.400785,
+        "benchmark_m": 180,
+        "utm_dem_m": 195.836,
+        "raw_dem_m": 195.86,
+        "distance_to_ghana_m": 0.0,
+        "within_25m": true
+      },
+      {
+        "point": "Lake Volta, open water",
+        "longitude": -0.015,
+        "latitude": 6.37,
+        "benchmark_m": 85,
+        "utm_dem_m": 79.5,
+        "raw_dem_m": 79.5,
+        "distance_to_ghana_m": 0.0,
+        "within_25m": true
+      }
+    ],
+    "summit_diagnostics": [
+      {
+        "point": "Afadja summit, original acceptance reference",
+        "longitude": 0.562041,
+        "latitude": 7.022447,
+        "benchmark_m": 885,
+        "utm_dem_m": 575.04,
+        "raw_dem_m": 575.095,
+        "distance_to_ghana_m": 0.0,
+        "within_25m": false
+      },
+      {
+        "point": "Afadja summit, coordinate-specific published elevation",
+        "longitude": 0.562041,
+        "latitude": 7.022447,
+        "benchmark_m": 587,
+        "utm_dem_m": 575.04,
+        "raw_dem_m": 575.095,
+        "distance_to_ghana_m": 0.0,
+        "within_25m": true
+      },
+      {
+        "point": "Alternative published Afadja position near Leklata",
+        "longitude": 0.603333,
+        "latitude": 7.026944,
+        "benchmark_m": 885,
+        "utm_dem_m": 903.913,
+        "raw_dem_m": 907.628,
+        "distance_to_ghana_m": 388.0,
+        "within_25m": true
+      },
+      {
+        "point": "Wikidata Afadja position",
+        "longitude": 0.355,
+        "latitude": 7.1444,
+        "benchmark_m": 885,
+        "utm_dem_m": 690.957,
+        "raw_dem_m": 681.474,
+        "distance_to_ghana_m": 0.0,
+        "within_25m": false
+      }
+    ],
+    "local_summit_maxima": {
+      "Afadja": {
+        "longitude": 0.562041,
+        "latitude": 7.022447,
+        "radius_m": 100,
+        "buffered_dem_max_m": 575.04,
+        "national_dem_max_m": 575.04
+      },
+      "Leklata": {
+        "longitude": 0.6032,
+        "latitude": 7.02698,
+        "radius_m": 600,
+        "buffered_dem_max_m": 907.398,
+        "national_dem_max_m": 805.196
+      }
+    }
+  }
+}

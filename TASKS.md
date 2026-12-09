@@ -12,7 +12,7 @@ promotes artefacts and marks a task done only after its artefact exists and its 
 | 2.1 | A2 | Implement and run resumable acquisition | A1 selected pins | done | `pipeline/00_fetch.py`, `pipeline/raw/` | Resume and tamper checks passed. Independent verification matched all 313 pins and 2,937,401,113 bytes |
 | 3.1 | A3 | Mosaic, void-fill, project and clip DEM | 2.1 | done | `pipeline/derived/dem_utm.tif` | Projected DEM reopened on the 30 m UTM 30N grid. All five approved elevation samples passed within ±25 m |
 | 3.2 | A3 | Derive slope, aspect and hillshade | 3.1 | done | `pipeline/derived/`, `pipeline/A3/surfaces-verification.json` | 293,158,808 valid cells per raster. All four masks matched the buffered boundary, the 45° plane test passed, and 424,800 source cells matched along 59 tile edges |
-| 3.3 | A3 | Build terrain and shaded relief tiles | 3.2 | in progress | `pipeline/tiles/` | PMTiles must open, decode and cover z0–12, with displayed relief clipped to Ghana |
+| 3.3 | A3 | Build terrain and shaded relief tiles | 3.2 | done | `pipeline/tiles/`, `pipeline/01_terrain.py` | Canonical verifier decoded all 3,711 tiles per archive across z0–12, checked clipped relief alpha and matched staged SHA-256 values. Terrain-RGB is 116,328,258 bytes and requires external storage |
 | 4.1 | A4 | Build deposits from eligible records | 2.1 | done | `pipeline/02_deposits.py`, `app/public/data/deposits.geojson` | Canonical rebuild matched verified SHA-256. All 36 features and 47 source records passed schema and containment checks. All 28 distinct source URLs passed live GET and content checks |
 | 5.1 | A5 | Propose scoring rules and prepare non-slope inputs | 2.1 | in progress | `pipeline/suitability.yaml` | Owner approved the scoring proposal. Input preparation and final config verification continue |
 | 5.2 | A5 | Generate and test independent suitability overlays | 3.2, 5.1 | queued | `pipeline/derived/`, `app/public/data/suitability.geojson` or PMTiles | No constrained overlap, unique classified area within 2%, spot checks recorded |
@@ -55,6 +55,18 @@ promotes artefacts and marks a task done only after its artefact exists and its 
   discrepancy at Leklata and specifies when A5 may use the final slope.
 - No existing Vercel project was specified. Use `ghana-resource-atlas` as the
   proposed name in the owner's Hobby workspace. Confirm protection before upload.
+- For external PMTiles, test the object origin separately from Vercel's page
+  protection. Cloudflare documents R2 with Access on a custom domain and the
+  public `r2.dev` endpoint disabled. Vercel Blob supports time-limited object
+  URLs. A manifest with an expiring URL needs a documented renewal path. Keep
+  account and write tokens out of browser assets. [R2 access controls](https://developers.cloudflare.com/r2/buckets/public-buckets/#access-control)
+  · [Vercel Blob signed URLs](https://vercel.com/changelog/signed-urls-are-now-available-for-vercel-blob)
+- A9 should evaluate a fixed GET/HEAD CDN rewrite to private Vercel Blob. Current
+  `vercel.json` route transforms support environment expansion for an upstream
+  Authorization header, which could keep the origin private through the protected
+  deployment without a Function. Restrict routes to named archive paths and read
+  methods, preserve Range, and verify 206 plus anonymous denial at both origins.
+  This is a candidate pending live validation. [Vercel route environment variables](https://vercel.com/docs/project-configuration/vercel-json#using-environment-variables-in-routes)
 
 - Default shell DNS was unavailable for public data and package hosts. A scoped
   escalated HEAD request to the official Copernicus DEM inventory returned HTTP 200.
