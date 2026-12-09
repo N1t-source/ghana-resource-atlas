@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ghana Resource Atlas</title>
+<meta name="description" content="A personal map of Ghana combining public mineral-occurrence data with a rough, disclosed land-suitability model (buildable / farmable / constrained).">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --paper:#f2f3f0; --plate:#e8e9e4; --ink:#1d2225; --ink-soft:#5a6469;
+  --rule:#cfd2ca; --accent:#a8641f;
+  --build:#3f6f93; --farm:#5f8a35; --constrained:#9c4a4a;
+  --gold:#c08a2e; --bauxite:#b4533a; --ferrous:#5a6b7a; --critical:#6a5a8c;
+  --font-display:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --font-body:"IBM Plex Sans",system-ui,sans-serif;
+  --font-mono:"IBM Plex Mono",ui-monospace,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#15191b; --plate:#1d2225; --ink:#e7e9e6; --ink-soft:#9aa4a8; --rule:#333b3f;
+  --accent:#d59a52; --build:#6ea7cd; --farm:#8fbb5c; --constrained:#cf7676;
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --paper:#15191b; --plate:#1d2225; --ink:#e7e9e6; --ink-soft:#9aa4a8; --rule:#333b3f;
+  --accent:#d59a52; --build:#6ea7cd; --farm:#8fbb5c; --constrained:#cf7676;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--font-body);display:flex;flex-direction:column}
+header{padding:14px max(16px,env(safe-area-inset-left,0px)) 12px max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;flex:none}
+h1{font-family:var(--font-display);font-size:1.25rem;font-weight:700;margin:0}
+.tag{font-family:var(--font-mono);font-size:.68rem;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);border:1px solid var(--rule);border-radius:2px;padding:2px 6px}
+.sub{color:var(--ink-soft);font-size:.82rem;max-width:60ch}
+.layout{flex:1;display:flex;min-height:0}
+#map{flex:1;min-width:0;background:var(--plate)}
+aside{width:300px;flex:none;border-left:1px solid var(--rule);overflow-y:auto;padding:14px;background:var(--paper)}
+@media (max-width:760px){.layout{flex-direction:column}aside{width:auto;border-left:none;border-top:1px solid var(--rule);max-height:45vh}#map{min-height:280px}}
+h2{font-family:var(--font-display);font-size:.72rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-soft);margin:18px 0 8px;padding-bottom:5px;border-bottom:1px solid var(--rule)}
+h2:first-child{margin-top:0}
+label.sw{display:flex;gap:8px;align-items:center;font-size:.86rem;margin-bottom:6px;cursor:pointer}
+input[type=checkbox]{accent-color:var(--accent)}
+.legend div{display:flex;gap:8px;align-items:center;font-size:.82rem;margin-bottom:5px}
+.dot{width:10px;height:10px;border-radius:50%;flex:none;border:1px solid rgba(0,0,0,.25)}
+.sw-box{width:15px;height:11px;flex:none;border:1px solid var(--rule)}
+.count{font-family:var(--font-mono);font-size:.72rem;color:var(--ink-soft);margin-left:auto}
+.detail{border:1px solid var(--rule);background:var(--plate);padding:10px 11px;font-size:.82rem}
+.detail .nm{font-family:var(--font-display);font-weight:600;margin:0 0 2px}
+.detail .ty{font-family:var(--font-mono);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin:0 0 6px}
+.muted{color:var(--ink-soft);font-size:.78rem;line-height:1.45}
+.weights{font-family:var(--font-mono);font-size:.74rem;line-height:1.6}
+.weights b{color:var(--ink)}
+.src{font-size:.78rem;margin-bottom:8px;line-height:1.4}
+.src a{color:var(--accent)}
+#loadmsg{font-size:.78rem;color:var(--ink-soft)}
+.leaflet-popup-content{font-family:var(--font-body);font-size:.85rem}
+.leaflet-popup-content b{font-family:var(--font-display)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Ghana Resource Atlas</h1>
+  <span class="tag">Personal project &middot; not surveyed</span>
+  <p class="sub">Public mineral occurrences plus a rough, disclosed buildable/farmable model. Positions and scores are estimates &mdash; see Model &amp; sources.</p>
+</header>
+<div class="layout">
+  <div id="map"></div>
+  <aside>
+    <h2>Layers</h2>
+    <label class="sw"><input type="checkbox" id="l-deposits" checked> Known mineral occurrences</label>
+    <label class="sw"><input type="checkbox" id="l-build"> <svg class="sw-box" viewBox="0 0 15 11"><rect width="15" height="11" fill="var(--build)" fill-opacity=".45"/></svg> Buildable (modelled)</label>
+    <label class="sw"><input type="checkbox" id="l-farm"> <svg class="sw-box" viewBox="0 0 15 11"><rect width="15" height="11" fill="var(--farm)" fill-opacity=".45"/></svg> Farmable (modelled)</label>
+    <label class="sw"><input type="checkbox" id="l-constrained"> <svg class="sw-box" viewBox="0 0 15 11"><rect width="15" height="11" fill="var(--constrained)" fill-opacity=".45"/></svg> Constrained (protected / steep / flood)</label>
+    <p id="loadmsg" class="muted"></p>
+
+    <h2>Commodity</h2>
+    <div class="legend" id="legend"></div>
+
+    <h2>Selection</h2>
+    <div class="detail" id="detail">Click a marker for details.</div>
+
+    <h2>Model &amp; sources</h2>
+    <p class="muted" id="model-note">Loading model details&hellip;</p>
+    <div class="weights" id="weights"></div>
+    <div id="sources"></div>
+  </aside>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const map = L.map('map', { preferCanvas: true }).setView([7.9, -1.2], 7);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 18,
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+}).addTo(map);
+
+const canvasRenderer = L.canvas({ padding: 0.4 });
+
+function cssVar(name){ return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+const COMMODITY = {
+  gold: cssVar('--gold'), bauxite: cssVar('--bauxite'), ferrous: cssVar('--ferrous'), critical: cssVar('--critical')
+};
+const CLASS_COLOR = { buildable: cssVar('--build'), farmable: cssVar('--farm'), constrained: cssVar('--constrained') };
+
+fetch('boundary.geojson').then(r => r.json()).then(gj => {
+  L.geoJSON(gj, { renderer: canvasRenderer, style: { color: cssVar('--ink'), weight: 1.1, fill: false, opacity: .55 } }).addTo(map);
+});
+
+let depositsLayer = null;
+fetch('deposits.geojson').then(r => r.json()).then(gj => {
+  const counts = {};
+  depositsLayer = L.geoJSON(gj, {
+    pointToLayer: (feature, latlng) => {
+      const c = feature.properties.commodity_group;
+      counts[c] = (counts[c] || 0) + 1;
+      return L.circleMarker(latlng, {
+        renderer: canvasRenderer, radius: 6, weight: 1.4,
+        color: cssVar('--paper'),
+        fillColor: COMMODITY[c] || '#888', fillOpacity: .9
+      });
+    },
+    onEachFeature: (feature, layer) => {
+      layer.on('click', () => showDetail(feature.properties));
+    }
+  }).addTo(map);
+  const legend = document.getElementById('legend');
+  const names = { gold: 'Gold', bauxite: 'Bauxite', ferrous: 'Manganese & iron', critical: 'Lithium & diamond' };
+  Object.keys(names).forEach(k => {
+    legend.insertAdjacentHTML('beforeend',
+      `<div><span class="dot" style="background:${COMMODITY[k]}"></span>${names[k]}<span class="count">${counts[k]||0}</span></div>`);
+  });
+});
+
+function showDetail(p) {
+  const acc = p.position_accuracy_m ? `${p.position_accuracy_m} m` : (p.position_accuracy_note || 'not reported by source');
+  document.getElementById('detail').innerHTML = `
+    <p class="nm">${p.name}</p>
+    <p class="ty">${p.commodity_group}${p.deposit_type ? ' &middot; ' + p.deposit_type : ''}</p>
+    <p class="muted">Position accuracy: ${acc}</p>
+    <p class="muted">Source: <a href="${p.source_url || p.original_source || '#'}" target="_blank" rel="noopener">${p.source_id || 'see source'}</a></p>
+  `;
+}
+
+document.getElementById('l-deposits').addEventListener('change', e => {
+  if (!depositsLayer) return;
+  if (e.target.checked) map.addLayer(depositsLayer); else map.removeLayer(depositsLayer);
+});
+
+let suitabilityData = null;
+let layerGroups = { buildable: null, farmable: null, constrained: null };
+const loadmsg = document.getElementById('loadmsg');
+
+function styleFor(props) {
+  const base = CLASS_COLOR[props.class] || '#999';
+  const bandOpacity = { high: .55, moderate: .38, low: .22 };
+  return { renderer: canvasRenderer, stroke: false, fillColor: base, fillOpacity: bandOpacity[props.band] ?? .3 };
+}
+
+async function ensureSuitability() {
+  if (suitabilityData) return suitabilityData;
+  loadmsg.textContent = 'Loading suitability model (~75 MB, one-time fetch)...';
+  const res = await fetch('suitability.geojson');
+  const gj = await res.json();
+  suitabilityData = { buildable: [], farmable: [], constrained: [] };
+  for (const f of gj.features) suitabilityData[f.properties.class].push(f);
+  loadmsg.textContent = `Loaded ${gj.features.length.toLocaleString()} modelled polygons.`;
+  return suitabilityData;
+}
+
+async function toggleSuitability(cls, on) {
+  if (on) {
+    const data = await ensureSuitability();
+    if (!layerGroups[cls]) {
+      layerGroups[cls] = L.geoJSON({ type: 'FeatureCollection', features: data[cls] }, { style: styleFor });
+    }
+    map.addLayer(layerGroups[cls]);
+  } else if (layerGroups[cls]) {
+    map.removeLayer(layerGroups[cls]);
+  }
+}
+document.getElementById('l-build').addEventListener('change', e => toggleSuitability('buildable', e.target.checked));
+document.getElementById('l-farm').addEventListener('change', e => toggleSuitability('farmable', e.target.checked));
+document.getElementById('l-constrained').addEventListener('change', e => toggleSuitability('constrained', e.target.checked));
+
+fetch('suitability-model.json').then(r => r.json()).then(m => {
+  document.getElementById('model-note').innerHTML =
+    `Model date <b>${m.date}</b>. A 30 m grid scored from slope, land cover, soil, rainfall, roads, settlements and protected areas &mdash; not a survey. Simplified here for display (~120 m tolerance) from the full-resolution output.`;
+  const w = document.getElementById('weights');
+  const fmt = (weights) => Object.entries(weights).map(([k, v]) => `${k}: ${v}`).join(' &middot; ');
+  w.innerHTML = `<b>Buildable weights</b><br>${fmt(m.rules.buildable.weights)}<br><br><b>Farmable weights</b><br>${fmt(m.rules.farmable.weights)}`;
+});
+
+fetch('attribution.json').then(r => r.json()).then(a => {
+  const el = document.getElementById('sources');
+  Object.values(a.sources).forEach(s => {
+    el.insertAdjacentHTML('beforeend', `<p class="src">${s.credit} <a href="${s.url}" target="_blank" rel="noopener">[source]</a></p>`);
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+numpy==2.4.6
+osmium==4.2.0
+pyogrio==0.12.1
+pyproj==3.7.2
+PyYAML==6.0.2
+rasterio==1.4.4
+scipy==1.16.3
+shapely==2.2.0

@@ -1,0 +1,88 @@
+schema_version: 1
+model_date: '2026-12-09'
+grid:
+  crs: EPSG:32630
+  resolution_m: 30
+  soil_statistics_resolution_m: 250
+  boundary_cell_rule: center
+source_ids:
+  boundary: ghana-adm0
+  slope: copernicus-dem
+  land_cover: esa-worldcover
+  soil: isric-soilgrids
+  rainfall: chirps
+  surface_water: jrc-surface-water
+  access_and_constraints: osm-ghana
+buildable:
+  weights:
+    slope: 0.30
+    land_cover: 0.20
+    road_distance: 0.20
+    flood_exposure: 0.15
+    settlement_distance: 0.15
+  slope:
+    edges_degrees: [5, 8, 15]
+    inclusive_upper_edge: true
+    scores: [1, 0.7, 0.3, 0]
+  land_cover: {10: 0.3, 20: 0.7, 30: 1, 40: 1, 50: 0.7, 60: 1, 70: 0, 80: 0, 90: 0, 95: 0, 100: 0}
+  road_distance: [[1000, 1], [10000, 0]]
+  settlement_distance: [[5000, 1], [30000, 0]]
+  flood_exposure:
+    buffer_m: 500
+    water_score: 0
+    near_water_score: 0.3
+    background_score: 1
+farmable:
+  weights:
+    slope: 0.20
+    soil_ph: 0.20
+    soil_organic_carbon: 0.15
+    annual_rainfall: 0.25
+    land_cover: 0.20
+  slope:
+    edges_degrees: [8, 15, 25]
+    inclusive_upper_edge: true
+    scores: [1, 0.6, 0.2, 0]
+  soil_ph: [[4.5, 0], [5.5, 1], [7.0, 1], [8.5, 0]]
+  soil_organic_carbon:
+    percentile_limits: [5, 95]
+    percentile_method: linear
+  annual_rainfall: [[600, 0], [1000, 1], [1600, 1], [2800, 0]]
+  land_cover: {10: 0.4, 20: 0.8, 30: 1, 40: 1, 50: 0, 60: 0.3, 70: 0, 80: 0, 90: 0, 95: 0, 100: 0}
+constraints:
+  slope_gt_degrees: 25
+  river_buffer_m: 100
+  precedence: [protected_area, permanent_water, steep_slope, river_buffer]
+inputs:
+  land_cover:
+    resampling: mode
+  jrc:
+    seasonality_year: 2024
+    non_water_code: 0
+    seasonal_codes_inclusive: [1, 11]
+    permanent_water_code: 12
+    unknown_code: 255
+    resampling: nearest
+  soil:
+    depths_cm: [[0, 5], [5, 15], [15, 30]]
+    stored_value_per_unit: 10
+    resampling: bilinear
+  rainfall:
+    years_inclusive: [1991, 2020]
+    require_all_years: true
+    resampling: bilinear
+  osm:
+    protected_boundary_values: [protected_area, national_park]
+    river_waterway_value: river
+    road_highway_values: [motorway, trunk, primary, secondary, tertiary, unclassified, residential, living_street, service, track, motorway_link, trunk_link, primary_link, secondary_link, tertiary_link]
+    restricted_access_tags: [access, vehicle, motor_vehicle]
+    restricted_access_values: ['no', private]
+    settlement_place_values: [city, town, village, hamlet]
+output:
+  moderate_minimum: 0.50
+  high_minimum: 0.70
+  sieve_below_ha: 5
+  sieve_connectivity: 4
+  simplify_m: 50
+  land_area_reference_sq_km: 227500
+  land_area_tolerance_fraction: 0.02
