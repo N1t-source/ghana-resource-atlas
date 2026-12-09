@@ -105,12 +105,12 @@ const COMMODITY = {
 };
 const CLASS_COLOR = { buildable: cssVar('--build'), farmable: cssVar('--farm'), constrained: cssVar('--constrained') };
 
-fetch('boundary.geojson').then(r => r.json()).then(gj => {
+fetch('public/data/boundary.geojson').then(r => r.json()).then(gj => {
   L.geoJSON(gj, { renderer: canvasRenderer, style: { color: cssVar('--ink'), weight: 1.1, fill: false, opacity: .55 } }).addTo(map);
 });
 
 let depositsLayer = null;
-fetch('deposits.geojson').then(r => r.json()).then(gj => {
+fetch('public/data/deposits.geojson').then(r => r.json()).then(gj => {
   const counts = {};
   depositsLayer = L.geoJSON(gj, {
     pointToLayer: (feature, latlng) => {
@@ -162,7 +162,7 @@ function styleFor(props) {
 async function ensureSuitability() {
   if (suitabilityData) return suitabilityData;
   loadmsg.textContent = 'Loading suitability model (~75 MB, one-time fetch)...';
-  const res = await fetch('suitability.geojson');
+  const res = await fetch('public/data/suitability.geojson');
   const gj = await res.json();
   suitabilityData = { buildable: [], farmable: [], constrained: [] };
   for (const f of gj.features) suitabilityData[f.properties.class].push(f);
@@ -185,7 +185,7 @@ document.getElementById('l-build').addEventListener('change', e => toggleSuitabi
 document.getElementById('l-farm').addEventListener('change', e => toggleSuitability('farmable', e.target.checked));
 document.getElementById('l-constrained').addEventListener('change', e => toggleSuitability('constrained', e.target.checked));
 
-fetch('suitability-model.json').then(r => r.json()).then(m => {
+fetch('public/data/suitability-model.json').then(r => r.json()).then(m => {
   document.getElementById('model-note').innerHTML =
     `Model date <b>${m.date}</b>. A 30 m grid scored from slope, land cover, soil, rainfall, roads, settlements and protected areas &mdash; not a survey. Simplified here for display (~120 m tolerance) from the full-resolution output.`;
   const w = document.getElementById('weights');
@@ -193,7 +193,7 @@ fetch('suitability-model.json').then(r => r.json()).then(m => {
   w.innerHTML = `<b>Buildable weights</b><br>${fmt(m.rules.buildable.weights)}<br><br><b>Farmable weights</b><br>${fmt(m.rules.farmable.weights)}`;
 });
 
-fetch('attribution.json').then(r => r.json()).then(a => {
+fetch('src/data/attribution.json').then(r => r.json()).then(a => {
   const el = document.getElementById('sources');
   Object.values(a.sources).forEach(s => {
     el.insertAdjacentHTML('beforeend', `<p class="src">${s.credit} <a href="${s.url}" target="_blank" rel="noopener">[source]</a></p>`);
